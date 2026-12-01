@@ -52,6 +52,11 @@ export const tabs = [
                 dest: '/standings',
             },
             {
+                icon: 'calendar_view_week',
+                label: 'Weekly Standings',
+                dest: '/weekly-standings',
+            },
+            {
                 icon: 'insights',
                 label: 'Shoulda Coulda Woulda',
                 dest: '/shoulda-coulda-woulda',
