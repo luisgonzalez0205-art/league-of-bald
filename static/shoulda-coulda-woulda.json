@@ -12,9 +12,10 @@
   8,
   9,
   10,
-  11
+  11,
+  12
  ],
- "updated": "2026-11-25 21:05 UTC",
+ "updated": "2026-12-01 10:19 UTC",
  "teams": [
   {
    "roster_id": 7,
@@ -35,22 +36,28 @@
    "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab"
   },
   {
-   "roster_id": 8,
-   "team": "Give Lamar his Flowers",
-   "manager": "Bernie55",
-   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg"
-  },
-  {
    "roster_id": 9,
    "team": "Honeydewshuffle",
    "manager": "Honeydewshuffle7",
    "avatar": "https://sleepercdn.com/avatars/thumbs/231432c081e403f0e263b07c31c1ac77"
   },
   {
+   "roster_id": 8,
+   "team": "Give Lamar his Flowers",
+   "manager": "Bernie55",
+   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg"
+  },
+  {
    "roster_id": 2,
    "team": "Mdots",
    "manager": "Mdots",
    "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi"
+  },
+  {
+   "roster_id": 4,
+   "team": "Kershaw",
+   "manager": "MFitz10",
+   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg"
   },
   {
    "roster_id": 11,
@@ -63,12 +70,6 @@
    "team": "Thunder Lips ",
    "manager": "Thunder_Lips",
    "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c"
-  },
-  {
-   "roster_id": 4,
-   "team": "Kershaw",
-   "manager": "MFitz10",
-   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg"
   },
   {
    "roster_id": 3,
@@ -95,73 +96,73 @@
    "cells": [
     {
      "schedule_of": 7,
-     "w": 9,
+     "w": 10,
      "l": 2,
      "t": 0
     },
     {
      "schedule_of": 1,
-     "w": 7,
+     "w": 8,
      "l": 4,
      "t": 0
     },
     {
      "schedule_of": 10,
-     "w": 11,
+     "w": 12,
      "l": 0,
      "t": 0
     },
     {
-     "schedule_of": 8,
+     "schedule_of": 9,
      "w": 10,
+     "l": 2,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 11,
      "l": 1,
      "t": 0
     },
     {
-     "schedule_of": 9,
-     "w": 9,
-     "l": 2,
-     "t": 0
-    },
-    {
      "schedule_of": 2,
-     "w": 9,
-     "l": 2,
-     "t": 0
-    },
-    {
-     "schedule_of": 11,
-     "w": 9,
-     "l": 2,
-     "t": 0
-    },
-    {
-     "schedule_of": 12,
-     "w": 9,
+     "w": 10,
      "l": 2,
      "t": 0
     },
     {
      "schedule_of": 4,
-     "w": 6,
+     "w": 7,
      "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 11,
+     "w": 10,
+     "l": 2,
+     "t": 0
+    },
+    {
+     "schedule_of": 12,
+     "w": 10,
+     "l": 2,
      "t": 0
     },
     {
      "schedule_of": 3,
      "w": 8,
-     "l": 3,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 6,
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0
     },
     {
      "schedule_of": 5,
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0
     }
@@ -173,72 +174,72 @@
     {
      "schedule_of": 7,
      "w": 8,
-     "l": 3,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 1,
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0
     },
     {
      "schedule_of": 10,
-     "w": 8,
-     "l": 3,
-     "t": 0
-    },
-    {
-     "schedule_of": 8,
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0
     },
     {
      "schedule_of": 9,
-     "w": 6,
+     "w": 7,
      "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 9,
+     "l": 3,
      "t": 0
     },
     {
      "schedule_of": 2,
      "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 4,
+     "w": 6,
      "l": 6,
      "t": 0
     },
     {
      "schedule_of": 11,
      "w": 5,
-     "l": 6,
+     "l": 7,
      "t": 0
     },
     {
      "schedule_of": 12,
-     "w": 8,
+     "w": 9,
      "l": 3,
-     "t": 0
-    },
-    {
-     "schedule_of": 4,
-     "w": 5,
-     "l": 6,
      "t": 0
     },
     {
      "schedule_of": 3,
      "w": 8,
-     "l": 3,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 6,
-     "w": 6,
+     "w": 7,
      "l": 5,
      "t": 0
     },
     {
      "schedule_of": 5,
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0
     }
@@ -250,150 +251,73 @@
     {
      "schedule_of": 7,
      "w": 6,
-     "l": 5,
+     "l": 6,
      "t": 0
     },
     {
      "schedule_of": 1,
-     "w": 5,
+     "w": 6,
      "l": 6,
      "t": 0
     },
     {
      "schedule_of": 10,
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0
     },
     {
-     "schedule_of": 8,
+     "schedule_of": 9,
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 0
     },
     {
-     "schedule_of": 9,
-     "w": 6,
-     "l": 5,
+     "schedule_of": 8,
+     "w": 8,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 2,
      "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 11,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 12,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 4,
-     "w": 4,
      "l": 7,
-     "t": 0
-    },
-    {
-     "schedule_of": 3,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 6,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 5,
-     "w": 4,
-     "l": 7,
-     "t": 0
-    }
-   ]
-  },
-  {
-   "roster_id": 8,
-   "cells": [
-    {
-     "schedule_of": 7,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 1,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 10,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 8,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 9,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 2,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 11,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 12,
-     "w": 7,
-     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 4,
      "w": 5,
-     "l": 6,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 11,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 12,
+     "w": 7,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 3,
-     "w": 6,
+     "w": 7,
      "l": 5,
      "t": 0
     },
     {
      "schedule_of": 6,
-     "w": 6,
+     "w": 7,
      "l": 5,
      "t": 0
     },
     {
      "schedule_of": 5,
-     "w": 6,
-     "l": 5,
+     "w": 5,
+     "l": 7,
      "t": 0
     }
    ]
@@ -403,74 +327,151 @@
    "cells": [
     {
      "schedule_of": 7,
+     "w": 8,
+     "l": 4,
+     "t": 0
+    },
+    {
+     "schedule_of": 1,
+     "w": 8,
+     "l": 4,
+     "t": 0
+    },
+    {
+     "schedule_of": 10,
+     "w": 6,
+     "l": 6,
+     "t": 0
+    },
+    {
+     "schedule_of": 9,
      "w": 7,
+     "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 11,
+     "l": 1,
+     "t": 0
+    },
+    {
+     "schedule_of": 2,
+     "w": 7,
+     "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 4,
+     "w": 3,
+     "l": 9,
+     "t": 0
+    },
+    {
+     "schedule_of": 11,
+     "w": 4,
+     "l": 8,
+     "t": 0
+    },
+    {
+     "schedule_of": 12,
+     "w": 10,
+     "l": 2,
+     "t": 0
+    },
+    {
+     "schedule_of": 3,
+     "w": 7,
+     "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 6,
+     "w": 8,
+     "l": 4,
+     "t": 0
+    },
+    {
+     "schedule_of": 5,
+     "w": 8,
+     "l": 4,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "roster_id": 8,
+   "cells": [
+    {
+     "schedule_of": 7,
+     "w": 8,
      "l": 4,
      "t": 0
     },
     {
      "schedule_of": 1,
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 10,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 8,
-     "w": 10,
-     "l": 1,
+     "w": 8,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 9,
-     "w": 6,
+     "w": 7,
+     "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 7,
      "l": 5,
      "t": 0
     },
     {
      "schedule_of": 2,
      "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 11,
-     "w": 3,
-     "l": 8,
-     "t": 0
-    },
-    {
-     "schedule_of": 12,
-     "w": 9,
-     "l": 2,
+     "l": 6,
      "t": 0
     },
     {
      "schedule_of": 4,
-     "w": 2,
-     "l": 9,
+     "w": 6,
+     "l": 6,
+     "t": 0
+    },
+    {
+     "schedule_of": 11,
+     "w": 7,
+     "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 12,
+     "w": 8,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 3,
      "w": 6,
-     "l": 5,
+     "l": 6,
      "t": 0
     },
     {
      "schedule_of": 6,
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 5,
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 0
     }
    ]
@@ -481,227 +482,73 @@
     {
      "schedule_of": 7,
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 1,
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0
     },
     {
      "schedule_of": 10,
-     "w": 8,
+     "w": 9,
      "l": 3,
      "t": 0
     },
     {
-     "schedule_of": 8,
+     "schedule_of": 9,
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 0
     },
     {
-     "schedule_of": 9,
-     "w": 6,
-     "l": 5,
+     "schedule_of": 8,
+     "w": 8,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 2,
      "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 11,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 12,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 4,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 3,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 6,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 5,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    }
-   ]
-  },
-  {
-   "roster_id": 11,
-   "cells": [
-    {
-     "schedule_of": 7,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 1,
-     "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 10,
-     "w": 4,
-     "l": 7,
-     "t": 0
-    },
-    {
-     "schedule_of": 8,
-     "w": 7,
-     "l": 4,
-     "t": 0
-    },
-    {
-     "schedule_of": 9,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 2,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 11,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 12,
-     "w": 4,
      "l": 7,
      "t": 0
     },
     {
      "schedule_of": 4,
-     "w": 4,
-     "l": 7,
-     "t": 0
-    },
-    {
-     "schedule_of": 3,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 6,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 5,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    }
-   ]
-  },
-  {
-   "roster_id": 12,
-   "cells": [
-    {
-     "schedule_of": 7,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 1,
-     "w": 4,
-     "l": 7,
-     "t": 0
-    },
-    {
-     "schedule_of": 10,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 8,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 9,
-     "w": 4,
-     "l": 7,
-     "t": 0
-    },
-    {
-     "schedule_of": 2,
-     "w": 4,
-     "l": 7,
+     "w": 7,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 11,
-     "w": 4,
-     "l": 7,
+     "w": 7,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 12,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 4,
-     "w": 4,
-     "l": 7,
+     "w": 8,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 3,
-     "w": 5,
-     "l": 6,
+     "w": 7,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 6,
-     "w": 3,
-     "l": 8,
+     "w": 7,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 5,
-     "w": 5,
-     "l": 6,
+     "w": 7,
+     "l": 5,
      "t": 0
     }
    ]
@@ -712,73 +559,227 @@
     {
      "schedule_of": 7,
      "w": 8,
-     "l": 3,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 1,
-     "w": 7,
+     "w": 8,
      "l": 4,
      "t": 0
     },
     {
      "schedule_of": 10,
-     "w": 6,
+     "w": 7,
      "l": 5,
      "t": 0
     },
     {
-     "schedule_of": 8,
-     "w": 8,
-     "l": 3,
+     "schedule_of": 9,
+     "w": 6,
+     "l": 6,
      "t": 0
     },
     {
-     "schedule_of": 9,
-     "w": 5,
-     "l": 6,
+     "schedule_of": 8,
+     "w": 9,
+     "l": 3,
      "t": 0
     },
     {
      "schedule_of": 2,
      "w": 3,
-     "l": 8,
+     "l": 9,
+     "t": 0
+    },
+    {
+     "schedule_of": 4,
+     "w": 5,
+     "l": 7,
      "t": 0
     },
     {
      "schedule_of": 11,
      "w": 3,
-     "l": 8,
+     "l": 9,
      "t": 0
     },
     {
      "schedule_of": 12,
      "w": 8,
-     "l": 3,
-     "t": 0
-    },
-    {
-     "schedule_of": 4,
-     "w": 4,
-     "l": 7,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 3,
      "w": 8,
-     "l": 3,
+     "l": 4,
      "t": 0
     },
     {
      "schedule_of": 6,
-     "w": 3,
+     "w": 4,
      "l": 8,
      "t": 0
     },
     {
      "schedule_of": 5,
      "w": 6,
+     "l": 6,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "roster_id": 11,
+   "cells": [
+    {
+     "schedule_of": 7,
+     "w": 7,
      "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 1,
+     "w": 7,
+     "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 10,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 9,
+     "w": 6,
+     "l": 6,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 7,
+     "l": 5,
+     "t": 0
+    },
+    {
+     "schedule_of": 2,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 4,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 11,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 12,
+     "w": 4,
+     "l": 8,
+     "t": 0
+    },
+    {
+     "schedule_of": 3,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 6,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 5,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "roster_id": 12,
+   "cells": [
+    {
+     "schedule_of": 7,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 1,
+     "w": 4,
+     "l": 8,
+     "t": 0
+    },
+    {
+     "schedule_of": 10,
+     "w": 6,
+     "l": 6,
+     "t": 0
+    },
+    {
+     "schedule_of": 9,
+     "w": 4,
+     "l": 8,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 2,
+     "w": 4,
+     "l": 8,
+     "t": 0
+    },
+    {
+     "schedule_of": 4,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 11,
+     "w": 4,
+     "l": 8,
+     "t": 0
+    },
+    {
+     "schedule_of": 12,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 3,
+     "w": 5,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 6,
+     "w": 3,
+     "l": 9,
+     "t": 0
+    },
+    {
+     "schedule_of": 5,
+     "w": 5,
+     "l": 7,
      "t": 0
     }
    ]
@@ -789,73 +790,73 @@
     {
      "schedule_of": 7,
      "w": 6,
-     "l": 5,
+     "l": 6,
      "t": 0
     },
     {
      "schedule_of": 1,
-     "w": 4,
+     "w": 5,
      "l": 7,
      "t": 0
     },
     {
      "schedule_of": 10,
-     "w": 5,
-     "l": 6,
-     "t": 0
-    },
-    {
-     "schedule_of": 8,
-     "w": 5,
+     "w": 6,
      "l": 6,
      "t": 0
     },
     {
      "schedule_of": 9,
      "w": 5,
-     "l": 6,
+     "l": 7,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 5,
+     "l": 7,
      "t": 0
     },
     {
      "schedule_of": 2,
      "w": 3,
-     "l": 8,
+     "l": 9,
+     "t": 0
+    },
+    {
+     "schedule_of": 4,
+     "w": 2,
+     "l": 10,
      "t": 0
     },
     {
      "schedule_of": 11,
      "w": 3,
-     "l": 8,
+     "l": 9,
      "t": 0
     },
     {
      "schedule_of": 12,
      "w": 4,
-     "l": 7,
-     "t": 0
-    },
-    {
-     "schedule_of": 4,
-     "w": 1,
-     "l": 10,
+     "l": 8,
      "t": 0
     },
     {
      "schedule_of": 3,
      "w": 4,
-     "l": 7,
+     "l": 8,
      "t": 0
     },
     {
      "schedule_of": 6,
      "w": 4,
-     "l": 7,
+     "l": 8,
      "t": 0
     },
     {
      "schedule_of": 5,
      "w": 2,
-     "l": 9,
+     "l": 10,
      "t": 0
     }
    ]
@@ -866,73 +867,73 @@
     {
      "schedule_of": 7,
      "w": 7,
-     "l": 4,
+     "l": 5,
      "t": 0
     },
     {
      "schedule_of": 1,
      "w": 6,
-     "l": 5,
+     "l": 6,
      "t": 0
     },
     {
      "schedule_of": 10,
      "w": 4,
-     "l": 7,
-     "t": 0
-    },
-    {
-     "schedule_of": 8,
-     "w": 6,
-     "l": 5,
+     "l": 8,
      "t": 0
     },
     {
      "schedule_of": 9,
      "w": 3,
-     "l": 8,
+     "l": 9,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 6,
+     "l": 6,
      "t": 0
     },
     {
      "schedule_of": 2,
      "w": 6,
-     "l": 5,
-     "t": 0
-    },
-    {
-     "schedule_of": 11,
-     "w": 3,
-     "l": 8,
-     "t": 0
-    },
-    {
-     "schedule_of": 12,
-     "w": 5,
      "l": 6,
      "t": 0
     },
     {
      "schedule_of": 4,
      "w": 3,
-     "l": 8,
+     "l": 9,
+     "t": 0
+    },
+    {
+     "schedule_of": 11,
+     "w": 3,
+     "l": 9,
+     "t": 0
+    },
+    {
+     "schedule_of": 12,
+     "w": 5,
+     "l": 7,
      "t": 0
     },
     {
      "schedule_of": 3,
      "w": 5,
-     "l": 6,
+     "l": 7,
      "t": 0
     },
     {
      "schedule_of": 6,
      "w": 3,
-     "l": 8,
+     "l": 9,
      "t": 0
     },
     {
      "schedule_of": 5,
      "w": 6,
-     "l": 5,
+     "l": 6,
      "t": 0
     }
    ]
@@ -943,73 +944,73 @@
     {
      "schedule_of": 7,
      "w": 4,
-     "l": 7,
+     "l": 8,
      "t": 0
     },
     {
      "schedule_of": 1,
      "w": 1,
-     "l": 10,
+     "l": 11,
      "t": 0
     },
     {
      "schedule_of": 10,
      "w": 3,
-     "l": 8,
-     "t": 0
-    },
-    {
-     "schedule_of": 8,
-     "w": 4,
-     "l": 7,
+     "l": 9,
      "t": 0
     },
     {
      "schedule_of": 9,
      "w": 0,
-     "l": 11,
+     "l": 12,
+     "t": 0
+    },
+    {
+     "schedule_of": 8,
+     "w": 4,
+     "l": 8,
      "t": 0
     },
     {
      "schedule_of": 2,
      "w": 0,
+     "l": 12,
+     "t": 0
+    },
+    {
+     "schedule_of": 4,
+     "w": 1,
      "l": 11,
      "t": 0
     },
     {
      "schedule_of": 11,
      "w": 1,
-     "l": 10,
+     "l": 11,
      "t": 0
     },
     {
      "schedule_of": 12,
      "w": 3,
-     "l": 8,
-     "t": 0
-    },
-    {
-     "schedule_of": 4,
-     "w": 0,
-     "l": 11,
+     "l": 9,
      "t": 0
     },
     {
      "schedule_of": 3,
      "w": 1,
-     "l": 10,
+     "l": 11,
      "t": 0
     },
     {
      "schedule_of": 6,
      "w": 0,
-     "l": 11,
+     "l": 12,
      "t": 0
     },
     {
      "schedule_of": 5,
      "w": 3,
-     "l": 8,
+     "l": 9,
      "t": 0
     }
    ]
@@ -1022,28 +1023,28 @@
    "manager": "junejune",
    "avatar": "https://sleepercdn.com/avatars/thumbs/6f8af62ac9aab14a8e6bfd4149235469",
    "actual": {
-    "w": 9,
+    "w": 10,
     "l": 2,
     "t": 0
    },
-   "expected_wins": 8.55,
-   "luck": 0.45,
+   "expected_wins": 9.45,
+   "luck": 0.55,
    "best_schedule": {
     "roster_id": 10,
     "team": "TheBurdenOfProof",
-    "w": 11,
+    "w": 12,
     "l": 0,
     "t": 0
    },
    "worst_schedule": {
     "roster_id": 4,
     "team": "Kershaw",
-    "w": 6,
+    "w": 7,
     "l": 5,
     "t": 0
    },
-   "opp_avg_points": 106.32,
-   "points_for": 1648.1,
+   "opp_avg_points": 109.37,
+   "points_for": 1828.44,
    "sos_rank": 12
   },
   {
@@ -1052,16 +1053,16 @@
    "manager": "luis",
    "avatar": "https://sleepercdn.com/avatars/thumbs/cc523656571fca27ed243976d06fe044",
    "actual": {
-    "w": 8,
+    "w": 9,
     "l": 3,
     "t": 0
    },
-   "expected_wins": 6.82,
-   "luck": 1.18,
+   "expected_wins": 7.45,
+   "luck": 1.55,
    "best_schedule": {
-    "roster_id": 3,
-    "team": "Copperfield",
-    "w": 8,
+    "roster_id": 5,
+    "team": "WetDogShit",
+    "w": 9,
     "l": 3,
     "t": 0
    },
@@ -1069,11 +1070,11 @@
     "roster_id": 2,
     "team": "Mdots",
     "w": 5,
-    "l": 6,
+    "l": 7,
     "t": 0
    },
-   "opp_avg_points": 120.41,
-   "points_for": 1510.4,
+   "opp_avg_points": 119.51,
+   "points_for": 1643.94,
    "sos_rank": 9
   },
   {
@@ -1082,59 +1083,29 @@
    "manager": "JimLacko",
    "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab",
    "actual": {
-    "w": 8,
+    "w": 9,
     "l": 3,
     "t": 0
    },
-   "expected_wins": 5.64,
-   "luck": 2.36,
+   "expected_wins": 6.18,
+   "luck": 2.82,
    "best_schedule": {
-    "roster_id": 3,
-    "team": "Copperfield",
-    "w": 7,
+    "roster_id": 8,
+    "team": "Give Lamar his Flowers",
+    "w": 8,
     "l": 4,
     "t": 0
    },
    "worst_schedule": {
-    "roster_id": 4,
-    "team": "Kershaw",
-    "w": 4,
+    "roster_id": 2,
+    "team": "Mdots",
+    "w": 5,
     "l": 7,
     "t": 0
    },
-   "opp_avg_points": 115.32,
-   "points_for": 1392.16,
+   "opp_avg_points": 114.78,
+   "points_for": 1524.7,
    "sos_rank": 10
-  },
-  {
-   "roster_id": 8,
-   "team": "Give Lamar his Flowers",
-   "manager": "Bernie55",
-   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg",
-   "actual": {
-    "w": 6,
-    "l": 5,
-    "t": 0
-   },
-   "expected_wins": 6.18,
-   "luck": -0.18,
-   "best_schedule": {
-    "roster_id": 7,
-    "team": "junejune",
-    "w": 7,
-    "l": 4,
-    "t": 0
-   },
-   "worst_schedule": {
-    "roster_id": 4,
-    "team": "Kershaw",
-    "w": 5,
-    "l": 6,
-    "t": 0
-   },
-   "opp_avg_points": 113.31,
-   "points_for": 1424.12,
-   "sos_rank": 11
   },
   {
    "roster_id": 9,
@@ -1142,29 +1113,59 @@
    "manager": "Honeydewshuffle7",
    "avatar": "https://sleepercdn.com/avatars/thumbs/231432c081e403f0e263b07c31c1ac77",
    "actual": {
-    "w": 6,
+    "w": 7,
     "l": 5,
     "t": 0
    },
-   "expected_wins": 6.27,
+   "expected_wins": 7.27,
    "luck": -0.27,
    "best_schedule": {
     "roster_id": 8,
     "team": "Give Lamar his Flowers",
-    "w": 10,
+    "w": 11,
     "l": 1,
     "t": 0
    },
    "worst_schedule": {
     "roster_id": 4,
     "team": "Kershaw",
-    "w": 2,
+    "w": 3,
     "l": 9,
     "t": 0
    },
-   "opp_avg_points": 125.66,
-   "points_for": 1411.44,
-   "sos_rank": 5
+   "opp_avg_points": 125.0,
+   "points_for": 1593.86,
+   "sos_rank": 6
+  },
+  {
+   "roster_id": 8,
+   "team": "Give Lamar his Flowers",
+   "manager": "Bernie55",
+   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg",
+   "actual": {
+    "w": 7,
+    "l": 5,
+    "t": 0
+   },
+   "expected_wins": 7.0,
+   "luck": 0.0,
+   "best_schedule": {
+    "roster_id": 7,
+    "team": "junejune",
+    "w": 8,
+    "l": 4,
+    "t": 0
+   },
+   "worst_schedule": {
+    "roster_id": 2,
+    "team": "Mdots",
+    "w": 6,
+    "l": 6,
+    "t": 0
+   },
+   "opp_avg_points": 114.26,
+   "points_for": 1567.74,
+   "sos_rank": 11
   },
   {
    "roster_id": 2,
@@ -1173,28 +1174,58 @@
    "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
    "actual": {
     "w": 5,
-    "l": 6,
+    "l": 7,
     "t": 0
    },
-   "expected_wins": 6.82,
-   "luck": -1.82,
+   "expected_wins": 7.55,
+   "luck": -2.55,
    "best_schedule": {
     "roster_id": 1,
     "team": "The 2nd WCE",
-    "w": 8,
+    "w": 9,
     "l": 3,
     "t": 0
    },
    "worst_schedule": {
-    "roster_id": 4,
-    "team": "Kershaw",
-    "w": 6,
+    "roster_id": 3,
+    "team": "Copperfield",
+    "w": 7,
     "l": 5,
     "t": 0
    },
-   "opp_avg_points": 127.32,
-   "points_for": 1536.32,
-   "sos_rank": 4
+   "opp_avg_points": 131.74,
+   "points_for": 1679.22,
+   "sos_rank": 3
+  },
+  {
+   "roster_id": 4,
+   "team": "Kershaw",
+   "manager": "MFitz10",
+   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
+   "actual": {
+    "w": 5,
+    "l": 7,
+    "t": 0
+   },
+   "expected_wins": 6.36,
+   "luck": -1.36,
+   "best_schedule": {
+    "roster_id": 8,
+    "team": "Give Lamar his Flowers",
+    "w": 9,
+    "l": 3,
+    "t": 0
+   },
+   "worst_schedule": {
+    "roster_id": 2,
+    "team": "Mdots",
+    "w": 3,
+    "l": 9,
+    "t": 0
+   },
+   "opp_avg_points": 141.01,
+   "points_for": 1544.02,
+   "sos_rank": 1
   },
   {
    "roster_id": 11,
@@ -1203,27 +1234,27 @@
    "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
    "actual": {
     "w": 5,
-    "l": 6,
-    "t": 0
-   },
-   "expected_wins": 5.18,
-   "luck": -0.18,
-   "best_schedule": {
-    "roster_id": 7,
-    "team": "junejune",
-    "w": 7,
-    "l": 4,
-    "t": 0
-   },
-   "worst_schedule": {
-    "roster_id": 4,
-    "team": "Kershaw",
-    "w": 4,
     "l": 7,
     "t": 0
    },
-   "opp_avg_points": 136.12,
-   "points_for": 1312.62,
+   "expected_wins": 5.55,
+   "luck": -0.55,
+   "best_schedule": {
+    "roster_id": 1,
+    "team": "The 2nd WCE",
+    "w": 7,
+    "l": 5,
+    "t": 0
+   },
+   "worst_schedule": {
+    "roster_id": 12,
+    "team": "Thunder Lips ",
+    "w": 4,
+    "l": 8,
+    "t": 0
+   },
+   "opp_avg_points": 136.74,
+   "points_for": 1437.32,
    "sos_rank": 2
   },
   {
@@ -1233,15 +1264,15 @@
    "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c",
    "actual": {
     "w": 5,
-    "l": 6,
+    "l": 7,
     "t": 0
    },
-   "expected_wins": 4.36,
-   "luck": 0.64,
+   "expected_wins": 4.55,
+   "luck": 0.45,
    "best_schedule": {
-    "roster_id": 3,
-    "team": "Copperfield",
-    "w": 5,
+    "roster_id": 10,
+    "team": "TheBurdenOfProof",
+    "w": 6,
     "l": 6,
     "t": 0
    },
@@ -1249,42 +1280,12 @@
     "roster_id": 6,
     "team": "WATSON your ass",
     "w": 3,
-    "l": 8,
+    "l": 9,
     "t": 0
    },
-   "opp_avg_points": 123.21,
-   "points_for": 1221.6,
+   "opp_avg_points": 124.07,
+   "points_for": 1331.24,
    "sos_rank": 7
-  },
-  {
-   "roster_id": 4,
-   "team": "Kershaw",
-   "manager": "MFitz10",
-   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
-   "actual": {
-    "w": 4,
-    "l": 7,
-    "t": 0
-   },
-   "expected_wins": 5.91,
-   "luck": -1.91,
-   "best_schedule": {
-    "roster_id": 3,
-    "team": "Copperfield",
-    "w": 8,
-    "l": 3,
-    "t": 0
-   },
-   "worst_schedule": {
-    "roster_id": 2,
-    "team": "Mdots",
-    "w": 3,
-    "l": 8,
-    "t": 0
-   },
-   "opp_avg_points": 144.12,
-   "points_for": 1414.1,
-   "sos_rank": 1
   },
   {
    "roster_id": 3,
@@ -1293,28 +1294,28 @@
    "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg",
    "actual": {
     "w": 4,
-    "l": 7,
+    "l": 8,
     "t": 0
    },
-   "expected_wins": 3.82,
-   "luck": 0.18,
+   "expected_wins": 4.09,
+   "luck": -0.09,
    "best_schedule": {
     "roster_id": 7,
     "team": "junejune",
     "w": 6,
-    "l": 5,
+    "l": 6,
     "t": 0
    },
    "worst_schedule": {
     "roster_id": 4,
     "team": "Kershaw",
-    "w": 1,
+    "w": 2,
     "l": 10,
     "t": 0
    },
-   "opp_avg_points": 125.58,
-   "points_for": 1200.88,
-   "sos_rank": 6
+   "opp_avg_points": 130.32,
+   "points_for": 1318.68,
+   "sos_rank": 5
   },
   {
    "roster_id": 6,
@@ -1323,7 +1324,7 @@
    "avatar": "https://sleepercdn.com/avatars/thumbs/06373b9c4d2bd34037b2706546f99c1d",
    "actual": {
     "w": 3,
-    "l": 8,
+    "l": 9,
     "t": 0
    },
    "expected_wins": 4.91,
@@ -1332,19 +1333,19 @@
     "roster_id": 7,
     "team": "junejune",
     "w": 7,
-    "l": 4,
+    "l": 5,
     "t": 0
    },
    "worst_schedule": {
     "roster_id": 4,
     "team": "Kershaw",
     "w": 3,
-    "l": 8,
+    "l": 9,
     "t": 0
    },
-   "opp_avg_points": 130.54,
-   "points_for": 1299.4,
-   "sos_rank": 3
+   "opp_avg_points": 130.48,
+   "points_for": 1406.22,
+   "sos_rank": 4
   },
   {
    "roster_id": 5,
@@ -1353,27 +1354,27 @@
    "avatar": "https://sleepercdn.com/uploads/ac924100cf478be8980de109bd090009.jpg",
    "actual": {
     "w": 3,
-    "l": 8,
+    "l": 9,
     "t": 0
    },
-   "expected_wins": 1.55,
-   "luck": 1.45,
+   "expected_wins": 1.64,
+   "luck": 1.36,
    "best_schedule": {
     "roster_id": 7,
     "team": "junejune",
     "w": 4,
-    "l": 7,
+    "l": 8,
     "t": 0
    },
    "worst_schedule": {
     "roster_id": 2,
     "team": "Mdots",
     "w": 0,
-    "l": 11,
+    "l": 12,
     "t": 0
    },
-   "opp_avg_points": 122.63,
-   "points_for": 1024.72,
+   "opp_avg_points": 123.46,
+   "points_for": 1133.56,
    "sos_rank": 8
   }
  ]
