@@ -1,0 +1,3072 @@
+{
+ "league": "Legend of Bald",
+ "season": "2026",
+ "weeks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "updated": "2026-12-01 10:33 UTC",
+ "scoring": {
+  "h2h_win": 6.0,
+  "h2h_tie": 3.0,
+  "median_win": 0.0,
+  "median_tie": 0.0,
+  "all_play_win": 0.0,
+  "non_opponent_win": 1.0,
+  "non_opponent_tie": 0.5,
+  "top_n": 0,
+  "top_n_bonus": 0.0,
+  "high_score_bonus": 0.0,
+  "points_for_multiplier": 0.0
+ },
+ "teams": [
+  {
+   "roster_id": 7,
+   "team": "junejune",
+   "manager": "junejune",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/6f8af62ac9aab14a8e6bfd4149235469"
+  },
+  {
+   "roster_id": 1,
+   "team": "The 2nd WCE",
+   "manager": "luis",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/cc523656571fca27ed243976d06fe044"
+  },
+  {
+   "roster_id": 9,
+   "team": "Honeydewshuffle",
+   "manager": "Honeydewshuffle7",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/231432c081e403f0e263b07c31c1ac77"
+  },
+  {
+   "roster_id": 10,
+   "team": "TheBurdenOfProof",
+   "manager": "JimLacko",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab"
+  },
+  {
+   "roster_id": 8,
+   "team": "Give Lamar his Flowers",
+   "manager": "Bernie55",
+   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg"
+  },
+  {
+   "roster_id": 2,
+   "team": "Mdots",
+   "manager": "Mdots",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi"
+  },
+  {
+   "roster_id": 4,
+   "team": "Kershaw",
+   "manager": "MFitz10",
+   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg"
+  },
+  {
+   "roster_id": 11,
+   "team": "2 Drakes Sutton Cock ",
+   "manager": "2Legit2QuitFantasy",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909"
+  },
+  {
+   "roster_id": 12,
+   "team": "Thunder Lips ",
+   "manager": "Thunder_Lips",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c"
+  },
+  {
+   "roster_id": 6,
+   "team": "WATSON your ass",
+   "manager": "aboevan28",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/06373b9c4d2bd34037b2706546f99c1d"
+  },
+  {
+   "roster_id": 3,
+   "team": "Copperfield",
+   "manager": "Rickrenova",
+   "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg"
+  },
+  {
+   "roster_id": 5,
+   "team": "WetDogShit",
+   "manager": "stanwaffles",
+   "avatar": "https://sleepercdn.com/uploads/ac924100cf478be8980de109bd090009.jpg"
+  }
+ ],
+ "weekly": [
+  {
+   "week": 1,
+   "median": 122.61,
+   "high": 204.2,
+   "rows": [
+    {
+     "roster_id": 6,
+     "points": 204.2,
+     "score_rank": 1,
+     "opponent": 4,
+     "opp_points": 127.2,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 16.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 7,
+     "points": 171.16,
+     "score_rank": 2,
+     "opponent": 2,
+     "opp_points": 143.8,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 15.0,
+     "place": 2,
+     "place_change": 0
+    },
+    {
+     "roster_id": 8,
+     "points": 154.86,
+     "score_rank": 3,
+     "opponent": 11,
+     "opp_points": 101.72,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 14.0,
+     "place": 3,
+     "place_change": 0
+    },
+    {
+     "roster_id": 3,
+     "points": 153.26,
+     "score_rank": 4,
+     "opponent": 9,
+     "opp_points": 118.02,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 13.0,
+     "total_vp": 13.0,
+     "place": 4,
+     "place_change": 0
+    },
+    {
+     "roster_id": 1,
+     "points": 108.96,
+     "score_rank": 8,
+     "opponent": 12,
+     "opp_points": 107.54,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 9.0,
+     "total_vp": 9.0,
+     "place": 5,
+     "place_change": 0
+    },
+    {
+     "roster_id": 2,
+     "points": 143.8,
+     "score_rank": 5,
+     "opponent": 7,
+     "opp_points": 171.16,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 7.0,
+     "place": 6,
+     "place_change": 0
+    },
+    {
+     "roster_id": 5,
+     "points": 106.16,
+     "score_rank": 10,
+     "opponent": 10,
+     "opp_points": 78.1,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 7.0,
+     "place": 7,
+     "place_change": 0
+    },
+    {
+     "roster_id": 4,
+     "points": 127.2,
+     "score_rank": 6,
+     "opponent": 6,
+     "opp_points": 204.2,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 6.0,
+     "total_vp": 6.0,
+     "place": 8,
+     "place_change": 0
+    },
+    {
+     "roster_id": 9,
+     "points": 118.02,
+     "score_rank": 7,
+     "opponent": 3,
+     "opp_points": 153.26,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 5.0,
+     "place": 9,
+     "place_change": 0
+    },
+    {
+     "roster_id": 12,
+     "points": 107.54,
+     "score_rank": 9,
+     "opponent": 1,
+     "opp_points": 108.96,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 3.0,
+     "place": 10,
+     "place_change": 0
+    },
+    {
+     "roster_id": 11,
+     "points": 101.72,
+     "score_rank": 11,
+     "opponent": 8,
+     "opp_points": 154.86,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 1.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 10,
+     "points": 78.1,
+     "score_rank": 12,
+     "opponent": 5,
+     "opp_points": 106.16,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 0.0,
+     "place": 12,
+     "place_change": 0
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "median": 107.26,
+   "high": 169.7,
+   "rows": [
+    {
+     "roster_id": 4,
+     "points": 169.7,
+     "score_rank": 1,
+     "opponent": 9,
+     "opp_points": 104.66,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 22.0,
+     "place": 3,
+     "place_change": 5
+    },
+    {
+     "roster_id": 7,
+     "points": 167.02,
+     "score_rank": 2,
+     "opponent": 12,
+     "opp_points": 112.02,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 30.0,
+     "place": 1,
+     "place_change": 1
+    },
+    {
+     "roster_id": 2,
+     "points": 161.68,
+     "score_rank": 3,
+     "opponent": 11,
+     "opp_points": 105.72,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 21.0,
+     "place": 5,
+     "place_change": 1
+    },
+    {
+     "roster_id": 1,
+     "points": 128.18,
+     "score_rank": 4,
+     "opponent": 10,
+     "opp_points": 105.46,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 13.0,
+     "total_vp": 22.0,
+     "place": 4,
+     "place_change": 1
+    },
+    {
+     "roster_id": 6,
+     "points": 108.8,
+     "score_rank": 6,
+     "opponent": 5,
+     "opp_points": 68.98,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 27.0,
+     "place": 2,
+     "place_change": -1
+    },
+    {
+     "roster_id": 12,
+     "points": 112.02,
+     "score_rank": 5,
+     "opponent": 7,
+     "opp_points": 167.02,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 10.0,
+     "place": 8,
+     "place_change": 2
+    },
+    {
+     "roster_id": 3,
+     "points": 95.52,
+     "score_rank": 10,
+     "opponent": 8,
+     "opp_points": 90.2,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 20.0,
+     "place": 6,
+     "place_change": -2
+    },
+    {
+     "roster_id": 11,
+     "points": 105.72,
+     "score_rank": 7,
+     "opponent": 2,
+     "opp_points": 161.68,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 6.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 10,
+     "points": 105.46,
+     "score_rank": 8,
+     "opponent": 1,
+     "opp_points": 128.18,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 4.0,
+     "total_vp": 4.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 9,
+     "points": 104.66,
+     "score_rank": 9,
+     "opponent": 4,
+     "opp_points": 169.7,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 8.0,
+     "place": 9,
+     "place_change": 0
+    },
+    {
+     "roster_id": 8,
+     "points": 90.2,
+     "score_rank": 11,
+     "opponent": 3,
+     "opp_points": 95.52,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 15.0,
+     "place": 7,
+     "place_change": -4
+    },
+    {
+     "roster_id": 5,
+     "points": 68.98,
+     "score_rank": 12,
+     "opponent": 6,
+     "opp_points": 108.8,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 7.0,
+     "place": 10,
+     "place_change": -3
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "median": 125.14,
+   "high": 168.88,
+   "rows": [
+    {
+     "roster_id": 1,
+     "points": 168.88,
+     "score_rank": 1,
+     "opponent": 6,
+     "opp_points": 143.64,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 38.0,
+     "place": 2,
+     "place_change": 2
+    },
+    {
+     "roster_id": 8,
+     "points": 152.04,
+     "score_rank": 2,
+     "opponent": 4,
+     "opp_points": 105.3,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 30.0,
+     "place": 4,
+     "place_change": 3
+    },
+    {
+     "roster_id": 11,
+     "points": 152.02,
+     "score_rank": 3,
+     "opponent": 3,
+     "opp_points": 83.16,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 20.0,
+     "place": 8,
+     "place_change": 3
+    },
+    {
+     "roster_id": 9,
+     "points": 142.12,
+     "score_rank": 5,
+     "opponent": 5,
+     "opp_points": 107.14,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 12.0,
+     "total_vp": 20.0,
+     "place": 7,
+     "place_change": 2
+    },
+    {
+     "roster_id": 7,
+     "points": 134.66,
+     "score_rank": 6,
+     "opponent": 10,
+     "opp_points": 103.94,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 41.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 12,
+     "points": 115.62,
+     "score_rank": 7,
+     "opponent": 2,
+     "opp_points": 102.64,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 10.0,
+     "total_vp": 20.0,
+     "place": 9,
+     "place_change": -1
+    },
+    {
+     "roster_id": 6,
+     "points": 143.64,
+     "score_rank": 4,
+     "opponent": 1,
+     "opp_points": 168.88,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 8.0,
+     "total_vp": 35.0,
+     "place": 3,
+     "place_change": -1
+    },
+    {
+     "roster_id": 5,
+     "points": 107.14,
+     "score_rank": 8,
+     "opponent": 9,
+     "opp_points": 142.12,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 4.0,
+     "total_vp": 11.0,
+     "place": 11,
+     "place_change": -1
+    },
+    {
+     "roster_id": 4,
+     "points": 105.3,
+     "score_rank": 9,
+     "opponent": 8,
+     "opp_points": 152.04,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 25.0,
+     "place": 5,
+     "place_change": -2
+    },
+    {
+     "roster_id": 10,
+     "points": 103.94,
+     "score_rank": 10,
+     "opponent": 7,
+     "opp_points": 134.66,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 6.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 2,
+     "points": 102.64,
+     "score_rank": 11,
+     "opponent": 12,
+     "opp_points": 115.62,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 22.0,
+     "place": 6,
+     "place_change": -1
+    },
+    {
+     "roster_id": 3,
+     "points": 83.16,
+     "score_rank": 12,
+     "opponent": 11,
+     "opp_points": 152.02,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 20.0,
+     "place": 10,
+     "place_change": -4
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "median": 132.31,
+   "high": 169.82,
+   "rows": [
+    {
+     "roster_id": 7,
+     "points": 169.82,
+     "score_rank": 1,
+     "opponent": 6,
+     "opp_points": 60.46,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 57.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 8,
+     "points": 160.28,
+     "score_rank": 2,
+     "opponent": 5,
+     "opp_points": 77.36,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 45.0,
+     "place": 2,
+     "place_change": 2
+    },
+    {
+     "roster_id": 12,
+     "points": 153.28,
+     "score_rank": 3,
+     "opponent": 11,
+     "opp_points": 104.84,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 34.0,
+     "place": 6,
+     "place_change": 3
+    },
+    {
+     "roster_id": 4,
+     "points": 152.28,
+     "score_rank": 4,
+     "opponent": 3,
+     "opp_points": 138.98,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 13.0,
+     "total_vp": 38.0,
+     "place": 4,
+     "place_change": 1
+    },
+    {
+     "roster_id": 10,
+     "points": 133.7,
+     "score_rank": 6,
+     "opponent": 2,
+     "opp_points": 130.92,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 17.0,
+     "place": 11,
+     "place_change": 1
+    },
+    {
+     "roster_id": 9,
+     "points": 122.28,
+     "score_rank": 8,
+     "opponent": 1,
+     "opp_points": 108.32,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 9.0,
+     "total_vp": 29.0,
+     "place": 7,
+     "place_change": 0
+    },
+    {
+     "roster_id": 3,
+     "points": 138.98,
+     "score_rank": 5,
+     "opponent": 4,
+     "opp_points": 152.28,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 27.0,
+     "place": 9,
+     "place_change": 1
+    },
+    {
+     "roster_id": 2,
+     "points": 130.92,
+     "score_rank": 7,
+     "opponent": 10,
+     "opp_points": 133.7,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 27.0,
+     "place": 8,
+     "place_change": -2
+    },
+    {
+     "roster_id": 1,
+     "points": 108.32,
+     "score_rank": 9,
+     "opponent": 9,
+     "opp_points": 122.28,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 41.0,
+     "place": 3,
+     "place_change": -1
+    },
+    {
+     "roster_id": 11,
+     "points": 104.84,
+     "score_rank": 10,
+     "opponent": 12,
+     "opp_points": 153.28,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 22.0,
+     "place": 10,
+     "place_change": -2
+    },
+    {
+     "roster_id": 5,
+     "points": 77.36,
+     "score_rank": 11,
+     "opponent": 8,
+     "opp_points": 160.28,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 12.0,
+     "place": 12,
+     "place_change": -1
+    },
+    {
+     "roster_id": 6,
+     "points": 60.46,
+     "score_rank": 12,
+     "opponent": 7,
+     "opp_points": 169.82,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 35.0,
+     "place": 5,
+     "place_change": -2
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "median": 130.86,
+   "high": 170.46,
+   "rows": [
+    {
+     "roster_id": 11,
+     "points": 170.46,
+     "score_rank": 1,
+     "opponent": 4,
+     "opp_points": 157.42,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 38.0,
+     "place": 6,
+     "place_change": 4
+    },
+    {
+     "roster_id": 7,
+     "points": 166.3,
+     "score_rank": 2,
+     "opponent": 9,
+     "opp_points": 134.84,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 72.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 6,
+     "points": 161.98,
+     "score_rank": 3,
+     "opponent": 2,
+     "opp_points": 128.16,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 49.0,
+     "place": 4,
+     "place_change": 1
+    },
+    {
+     "roster_id": 1,
+     "points": 132.8,
+     "score_rank": 6,
+     "opponent": 8,
+     "opp_points": 128.92,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 52.0,
+     "place": 2,
+     "place_change": 1
+    },
+    {
+     "roster_id": 4,
+     "points": 157.42,
+     "score_rank": 4,
+     "opponent": 11,
+     "opp_points": 170.46,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 8.0,
+     "total_vp": 46.0,
+     "place": 5,
+     "place_change": -1
+    },
+    {
+     "roster_id": 10,
+     "points": 127.54,
+     "score_rank": 9,
+     "opponent": 12,
+     "opp_points": 90.36,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 8.0,
+     "total_vp": 25.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 9,
+     "points": 134.84,
+     "score_rank": 5,
+     "opponent": 7,
+     "opp_points": 166.3,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 36.0,
+     "place": 7,
+     "place_change": 0
+    },
+    {
+     "roster_id": 5,
+     "points": 118.64,
+     "score_rank": 10,
+     "opponent": 3,
+     "opp_points": 65.74,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 19.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 8,
+     "points": 128.92,
+     "score_rank": 7,
+     "opponent": 1,
+     "opp_points": 132.8,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 50.0,
+     "place": 3,
+     "place_change": -1
+    },
+    {
+     "roster_id": 2,
+     "points": 128.16,
+     "score_rank": 8,
+     "opponent": 6,
+     "opp_points": 161.98,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 4.0,
+     "total_vp": 31.0,
+     "place": 9,
+     "place_change": -1
+    },
+    {
+     "roster_id": 12,
+     "points": 90.36,
+     "score_rank": 11,
+     "opponent": 10,
+     "opp_points": 127.54,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 35.0,
+     "place": 8,
+     "place_change": -2
+    },
+    {
+     "roster_id": 3,
+     "points": 65.74,
+     "score_rank": 12,
+     "opponent": 5,
+     "opp_points": 118.64,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 27.0,
+     "place": 10,
+     "place_change": -1
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "median": 111.8,
+   "high": 175.62,
+   "rows": [
+    {
+     "roster_id": 10,
+     "points": 175.62,
+     "score_rank": 1,
+     "opponent": 11,
+     "opp_points": 136.2,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 41.0,
+     "place": 9,
+     "place_change": 2
+    },
+    {
+     "roster_id": 7,
+     "points": 152.5,
+     "score_rank": 2,
+     "opponent": 8,
+     "opp_points": 92.52,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 87.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 9,
+     "points": 117.94,
+     "score_rank": 4,
+     "opponent": 2,
+     "opp_points": 100.16,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 13.0,
+     "total_vp": 49.0,
+     "place": 6,
+     "place_change": 1
+    },
+    {
+     "roster_id": 12,
+     "points": 116.48,
+     "score_rank": 5,
+     "opponent": 6,
+     "opp_points": 109.72,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 12.0,
+     "total_vp": 47.0,
+     "place": 8,
+     "place_change": 0
+    },
+    {
+     "roster_id": 4,
+     "points": 113.88,
+     "score_rank": 6,
+     "opponent": 5,
+     "opp_points": 88.48,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 57.0,
+     "place": 3,
+     "place_change": 2
+    },
+    {
+     "roster_id": 11,
+     "points": 136.2,
+     "score_rank": 3,
+     "opponent": 10,
+     "opp_points": 175.62,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 9.0,
+     "total_vp": 47.0,
+     "place": 7,
+     "place_change": -1
+    },
+    {
+     "roster_id": 1,
+     "points": 103.2,
+     "score_rank": 8,
+     "opponent": 3,
+     "opp_points": 61.9,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 9.0,
+     "total_vp": 61.0,
+     "place": 2,
+     "place_change": 0
+    },
+    {
+     "roster_id": 6,
+     "points": 109.72,
+     "score_rank": 7,
+     "opponent": 12,
+     "opp_points": 116.48,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 54.0,
+     "place": 4,
+     "place_change": 0
+    },
+    {
+     "roster_id": 2,
+     "points": 100.16,
+     "score_rank": 9,
+     "opponent": 9,
+     "opp_points": 117.94,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 34.0,
+     "place": 10,
+     "place_change": -1
+    },
+    {
+     "roster_id": 8,
+     "points": 92.52,
+     "score_rank": 10,
+     "opponent": 7,
+     "opp_points": 152.5,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 52.0,
+     "place": 5,
+     "place_change": -2
+    },
+    {
+     "roster_id": 5,
+     "points": 88.48,
+     "score_rank": 11,
+     "opponent": 4,
+     "opp_points": 113.88,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 20.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 3,
+     "points": 61.9,
+     "score_rank": 12,
+     "opponent": 1,
+     "opp_points": 103.2,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 27.0,
+     "place": 11,
+     "place_change": -1
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "median": 137.51,
+   "high": 163.08,
+   "rows": [
+    {
+     "roster_id": 9,
+     "points": 163.08,
+     "score_rank": 1,
+     "opponent": 12,
+     "opp_points": 91.9,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 65.0,
+     "place": 4,
+     "place_change": 2
+    },
+    {
+     "roster_id": 11,
+     "points": 150.94,
+     "score_rank": 2,
+     "opponent": 5,
+     "opp_points": 81.92,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 62.0,
+     "place": 6,
+     "place_change": 1
+    },
+    {
+     "roster_id": 8,
+     "points": 150.88,
+     "score_rank": 3,
+     "opponent": 2,
+     "opp_points": 148.92,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 66.0,
+     "place": 3,
+     "place_change": 2
+    },
+    {
+     "roster_id": 10,
+     "points": 143.88,
+     "score_rank": 5,
+     "opponent": 6,
+     "opp_points": 81.74,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 12.0,
+     "total_vp": 53.0,
+     "place": 8,
+     "place_change": 1
+    },
+    {
+     "roster_id": 4,
+     "points": 138.5,
+     "score_rank": 6,
+     "opponent": 1,
+     "opp_points": 125.38,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 68.0,
+     "place": 2,
+     "place_change": 1
+    },
+    {
+     "roster_id": 3,
+     "points": 136.52,
+     "score_rank": 7,
+     "opponent": 7,
+     "opp_points": 117.72,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 10.0,
+     "total_vp": 37.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 2,
+     "points": 148.92,
+     "score_rank": 4,
+     "opponent": 8,
+     "opp_points": 150.88,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 8.0,
+     "total_vp": 42.0,
+     "place": 10,
+     "place_change": 0
+    },
+    {
+     "roster_id": 1,
+     "points": 125.38,
+     "score_rank": 8,
+     "opponent": 4,
+     "opp_points": 138.5,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 4.0,
+     "total_vp": 65.0,
+     "place": 5,
+     "place_change": -3
+    },
+    {
+     "roster_id": 7,
+     "points": 117.72,
+     "score_rank": 9,
+     "opponent": 3,
+     "opp_points": 136.52,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 90.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 12,
+     "points": 91.9,
+     "score_rank": 10,
+     "opponent": 9,
+     "opp_points": 163.08,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 49.0,
+     "place": 9,
+     "place_change": -1
+    },
+    {
+     "roster_id": 5,
+     "points": 81.92,
+     "score_rank": 11,
+     "opponent": 11,
+     "opp_points": 150.94,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 21.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 6,
+     "points": 81.74,
+     "score_rank": 12,
+     "opponent": 10,
+     "opp_points": 143.88,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 54.0,
+     "place": 7,
+     "place_change": -3
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "median": 110.99,
+   "high": 208.18,
+   "rows": [
+    {
+     "roster_id": 1,
+     "points": 208.18,
+     "score_rank": 1,
+     "opponent": 5,
+     "opp_points": 101.28,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 81.0,
+     "place": 2,
+     "place_change": 3
+    },
+    {
+     "roster_id": 2,
+     "points": 166.14,
+     "score_rank": 2,
+     "opponent": 3,
+     "opp_points": 111.18,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 57.0,
+     "place": 8,
+     "place_change": 2
+    },
+    {
+     "roster_id": 8,
+     "points": 164.3,
+     "score_rank": 3,
+     "opponent": 12,
+     "opp_points": 91.98,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 80.0,
+     "place": 3,
+     "place_change": 0
+    },
+    {
+     "roster_id": 7,
+     "points": 141.36,
+     "score_rank": 4,
+     "opponent": 4,
+     "opp_points": 94.28,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 13.0,
+     "total_vp": 103.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 10,
+     "points": 127.4,
+     "score_rank": 5,
+     "opponent": 9,
+     "opp_points": 110.8,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 12.0,
+     "total_vp": 65.0,
+     "place": 7,
+     "place_change": 1
+    },
+    {
+     "roster_id": 11,
+     "points": 109.36,
+     "score_rank": 8,
+     "opponent": 6,
+     "opp_points": 102.96,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 9.0,
+     "total_vp": 71.0,
+     "place": 4,
+     "place_change": 2
+    },
+    {
+     "roster_id": 3,
+     "points": 111.18,
+     "score_rank": 6,
+     "opponent": 2,
+     "opp_points": 166.14,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 6.0,
+     "total_vp": 43.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 9,
+     "points": 110.8,
+     "score_rank": 7,
+     "opponent": 10,
+     "opp_points": 127.4,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 70.0,
+     "place": 5,
+     "place_change": -1
+    },
+    {
+     "roster_id": 6,
+     "points": 102.96,
+     "score_rank": 9,
+     "opponent": 11,
+     "opp_points": 109.36,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 57.0,
+     "place": 9,
+     "place_change": -2
+    },
+    {
+     "roster_id": 5,
+     "points": 101.28,
+     "score_rank": 10,
+     "opponent": 1,
+     "opp_points": 208.18,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 23.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 4,
+     "points": 94.28,
+     "score_rank": 11,
+     "opponent": 7,
+     "opp_points": 141.36,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 69.0,
+     "place": 6,
+     "place_change": -4
+    },
+    {
+     "roster_id": 12,
+     "points": 91.98,
+     "score_rank": 12,
+     "opponent": 8,
+     "opp_points": 164.3,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 49.0,
+     "place": 10,
+     "place_change": -1
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "median": 109.78,
+   "high": 165.78,
+   "rows": [
+    {
+     "roster_id": 2,
+     "points": 165.78,
+     "score_rank": 1,
+     "opponent": 4,
+     "opp_points": 116.72,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 73.0,
+     "place": 7,
+     "place_change": 1
+    },
+    {
+     "roster_id": 1,
+     "points": 155.64,
+     "score_rank": 2,
+     "opponent": 11,
+     "opp_points": 93.36,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 96.0,
+     "place": 2,
+     "place_change": 0
+    },
+    {
+     "roster_id": 9,
+     "points": 146.18,
+     "score_rank": 3,
+     "opponent": 6,
+     "opp_points": 121.28,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 84.0,
+     "place": 3,
+     "place_change": 2
+    },
+    {
+     "roster_id": 7,
+     "points": 109.96,
+     "score_rank": 6,
+     "opponent": 5,
+     "opp_points": 60.2,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 114.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 10,
+     "points": 109.6,
+     "score_rank": 7,
+     "opponent": 8,
+     "opp_points": 83.32,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 10.0,
+     "total_vp": 75.0,
+     "place": 6,
+     "place_change": 1
+    },
+    {
+     "roster_id": 12,
+     "points": 106.84,
+     "score_rank": 8,
+     "opponent": 3,
+     "opp_points": 101.66,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 9.0,
+     "total_vp": 58.0,
+     "place": 10,
+     "place_change": 0
+    },
+    {
+     "roster_id": 6,
+     "points": 121.28,
+     "score_rank": 4,
+     "opponent": 9,
+     "opp_points": 146.18,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 8.0,
+     "total_vp": 65.0,
+     "place": 9,
+     "place_change": 0
+    },
+    {
+     "roster_id": 4,
+     "points": 116.72,
+     "score_rank": 5,
+     "opponent": 2,
+     "opp_points": 165.78,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 76.0,
+     "place": 5,
+     "place_change": 1
+    },
+    {
+     "roster_id": 3,
+     "points": 101.66,
+     "score_rank": 9,
+     "opponent": 12,
+     "opp_points": 106.84,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 46.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 11,
+     "points": 93.36,
+     "score_rank": 10,
+     "opponent": 1,
+     "opp_points": 155.64,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 73.0,
+     "place": 8,
+     "place_change": -4
+    },
+    {
+     "roster_id": 8,
+     "points": 83.32,
+     "score_rank": 11,
+     "opponent": 10,
+     "opp_points": 109.6,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 81.0,
+     "place": 4,
+     "place_change": -1
+    },
+    {
+     "roster_id": 5,
+     "points": 60.2,
+     "score_rank": 12,
+     "opponent": 7,
+     "opp_points": 109.96,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 23.0,
+     "place": 12,
+     "place_change": 0
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "median": 131.34,
+   "high": 167.06,
+   "rows": [
+    {
+     "roster_id": 1,
+     "points": 167.06,
+     "score_rank": 1,
+     "opponent": 7,
+     "opp_points": 166.04,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 112.0,
+     "place": 2,
+     "place_change": 0
+    },
+    {
+     "roster_id": 12,
+     "points": 157.18,
+     "score_rank": 3,
+     "opponent": 4,
+     "opp_points": 102.8,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 72.0,
+     "place": 9,
+     "place_change": 1
+    },
+    {
+     "roster_id": 10,
+     "points": 150.12,
+     "score_rank": 4,
+     "opponent": 3,
+     "opp_points": 130.12,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 13.0,
+     "total_vp": 88.0,
+     "place": 4,
+     "place_change": 2
+    },
+    {
+     "roster_id": 8,
+     "points": 134.12,
+     "score_rank": 5,
+     "opponent": 6,
+     "opp_points": 98.42,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 12.0,
+     "total_vp": 93.0,
+     "place": 3,
+     "place_change": 1
+    },
+    {
+     "roster_id": 2,
+     "points": 132.56,
+     "score_rank": 6,
+     "opponent": 5,
+     "opp_points": 111.8,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 84.0,
+     "place": 6,
+     "place_change": 1
+    },
+    {
+     "roster_id": 7,
+     "points": 166.04,
+     "score_rank": 2,
+     "opponent": 1,
+     "opp_points": 167.06,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 10.0,
+     "total_vp": 124.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 11,
+     "points": 124.12,
+     "score_rank": 8,
+     "opponent": 9,
+     "opp_points": 119.18,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 9.0,
+     "total_vp": 82.0,
+     "place": 7,
+     "place_change": 1
+    },
+    {
+     "roster_id": 3,
+     "points": 130.12,
+     "score_rank": 7,
+     "opponent": 10,
+     "opp_points": 150.12,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 51.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 9,
+     "points": 119.18,
+     "score_rank": 9,
+     "opponent": 11,
+     "opp_points": 124.12,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 87.0,
+     "place": 5,
+     "place_change": -2
+    },
+    {
+     "roster_id": 5,
+     "points": 111.8,
+     "score_rank": 10,
+     "opponent": 2,
+     "opp_points": 132.56,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 25.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 4,
+     "points": 102.8,
+     "score_rank": 11,
+     "opponent": 12,
+     "opp_points": 157.18,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 77.0,
+     "place": 8,
+     "place_change": -3
+    },
+    {
+     "roster_id": 6,
+     "points": 98.42,
+     "score_rank": 12,
+     "opponent": 8,
+     "opp_points": 134.12,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 65.0,
+     "place": 10,
+     "place_change": -1
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "median": 117.76,
+   "high": 155.56,
+   "rows": [
+    {
+     "roster_id": 2,
+     "points": 155.56,
+     "score_rank": 1,
+     "opponent": 1,
+     "opp_points": 103.8,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 100.0,
+     "place": 4,
+     "place_change": 2
+    },
+    {
+     "roster_id": 7,
+     "points": 151.56,
+     "score_rank": 2,
+     "opponent": 11,
+     "opp_points": 63.88,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 139.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 10,
+     "points": 136.8,
+     "score_rank": 3,
+     "opponent": 4,
+     "opp_points": 136.02,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 102.0,
+     "place": 3,
+     "place_change": 1
+    },
+    {
+     "roster_id": 9,
+     "points": 132.34,
+     "score_rank": 5,
+     "opponent": 8,
+     "opp_points": 112.68,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 12.0,
+     "total_vp": 99.0,
+     "place": 5,
+     "place_change": 0
+    },
+    {
+     "roster_id": 3,
+     "points": 122.84,
+     "score_rank": 6,
+     "opponent": 6,
+     "opp_points": 106.2,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 62.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 4,
+     "points": 136.02,
+     "score_rank": 4,
+     "opponent": 10,
+     "opp_points": 136.8,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 8.0,
+     "total_vp": 85.0,
+     "place": 7,
+     "place_change": 1
+    },
+    {
+     "roster_id": 5,
+     "points": 102.76,
+     "score_rank": 10,
+     "opponent": 12,
+     "opp_points": 78.4,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 7.0,
+     "total_vp": 32.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 8,
+     "points": 112.68,
+     "score_rank": 7,
+     "opponent": 9,
+     "opp_points": 132.34,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 98.0,
+     "place": 6,
+     "place_change": -3
+    },
+    {
+     "roster_id": 6,
+     "points": 106.2,
+     "score_rank": 8,
+     "opponent": 3,
+     "opp_points": 122.84,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 4.0,
+     "total_vp": 69.0,
+     "place": 10,
+     "place_change": 0
+    },
+    {
+     "roster_id": 1,
+     "points": 103.8,
+     "score_rank": 9,
+     "opponent": 2,
+     "opp_points": 155.56,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 115.0,
+     "place": 2,
+     "place_change": 0
+    },
+    {
+     "roster_id": 12,
+     "points": 78.4,
+     "score_rank": 11,
+     "opponent": 5,
+     "opp_points": 102.76,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 73.0,
+     "place": 9,
+     "place_change": 0
+    },
+    {
+     "roster_id": 11,
+     "points": 63.88,
+     "score_rank": 12,
+     "opponent": 7,
+     "opp_points": 151.56,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 82.0,
+     "place": 8,
+     "place_change": -1
+    }
+   ]
+  },
+  {
+   "week": 12,
+   "median": 131.23,
+   "high": 182.42,
+   "rows": [
+    {
+     "roster_id": 9,
+     "points": 182.42,
+     "score_rank": 1,
+     "opponent": 3,
+     "opp_points": 117.8,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 115.0,
+     "place": 3,
+     "place_change": 2
+    },
+    {
+     "roster_id": 7,
+     "points": 180.34,
+     "score_rank": 2,
+     "opponent": 2,
+     "opp_points": 142.9,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 154.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 8,
+     "points": 143.62,
+     "score_rank": 3,
+     "opponent": 11,
+     "opp_points": 124.7,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 14.0,
+     "total_vp": 112.0,
+     "place": 5,
+     "place_change": 1
+    },
+    {
+     "roster_id": 1,
+     "points": 133.54,
+     "score_rank": 5,
+     "opponent": 12,
+     "opp_points": 109.64,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 12.0,
+     "total_vp": 127.0,
+     "place": 2,
+     "place_change": 0
+    },
+    {
+     "roster_id": 10,
+     "points": 132.54,
+     "score_rank": 6,
+     "opponent": 5,
+     "opp_points": 108.84,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 113.0,
+     "place": 4,
+     "place_change": -1
+    },
+    {
+     "roster_id": 4,
+     "points": 129.92,
+     "score_rank": 7,
+     "opponent": 6,
+     "opp_points": 106.82,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 10.0,
+     "total_vp": 95.0,
+     "place": 7,
+     "place_change": 0
+    },
+    {
+     "roster_id": 2,
+     "points": 142.9,
+     "score_rank": 4,
+     "opponent": 7,
+     "opp_points": 180.34,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 8,
+      "l": 2,
+      "t": 0
+     },
+     "non_opp_vp": 8.0,
+     "bonus_vp": 0.0,
+     "vp": 8.0,
+     "total_vp": 108.0,
+     "place": 6,
+     "place_change": -2
+    },
+    {
+     "roster_id": 11,
+     "points": 124.7,
+     "score_rank": 8,
+     "opponent": 8,
+     "opp_points": 143.62,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 4.0,
+     "total_vp": 86.0,
+     "place": 8,
+     "place_change": 0
+    },
+    {
+     "roster_id": 3,
+     "points": 117.8,
+     "score_rank": 9,
+     "opponent": 9,
+     "opp_points": 182.42,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 65.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 12,
+     "points": 109.64,
+     "score_rank": 10,
+     "opponent": 1,
+     "opp_points": 133.54,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 75.0,
+     "place": 9,
+     "place_change": 0
+    },
+    {
+     "roster_id": 5,
+     "points": 108.84,
+     "score_rank": 11,
+     "opponent": 10,
+     "opp_points": 132.54,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 1,
+      "l": 9,
+      "t": 0
+     },
+     "non_opp_vp": 1.0,
+     "bonus_vp": 0.0,
+     "vp": 1.0,
+     "total_vp": 33.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 6,
+     "points": 106.82,
+     "score_rank": 12,
+     "opponent": 4,
+     "opp_points": 129.92,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 69.0,
+     "place": 10,
+     "place_change": 0
+    }
+   ]
+  }
+ ]
+}
