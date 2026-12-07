@@ -19,7 +19,8 @@ No API key or dependencies are needed. Python 3.8+ standard library only.
 4. **Allow the workflow to push:** Settings → Actions → General → Workflow permissions →
    "Read and write permissions."
 5. **Run it once by hand:** Actions tab → "Update Sleeper standings" → Run workflow.
-   After that it runs every Wednesday morning automatically.
+   After that it runs automatically once the Monday night game is final, and again
+   Wednesday morning for stat corrections.
 
 To run locally: `cd sleeper-standings && python standings.py`
 
@@ -55,5 +56,3 @@ Only regular-season weeks are counted (it stops before your league's playoff sta
   Sleeper's own W-L will already include it. This script calculates everything from
   weekly scores itself, so its numbers don't depend on that setting.
 - Commissioner score overrides (`custom_points` in Sleeper) are respected.
-- For stat corrections, add a second cron line (e.g. Friday) to the workflow so the
-  standings refresh after late adjustments.

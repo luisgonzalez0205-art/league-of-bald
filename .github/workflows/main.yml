@@ -2,6 +2,10 @@ name: Update Sleeper standings
 
 on:
   schedule:
+    # Monday night (times are UTC): check every 20 minutes from about 10 or 11 PM to
+    # 5 AM Eastern, and update once the last game is final
+    - cron: "7,27,47 3-9 * * 2"
+    # Wednesday morning: pick up stat corrections
     - cron: "0 12 * * 3"
   workflow_dispatch:
 
@@ -27,25 +31,44 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check if the week is final
+        id: check
+        env:
+          SLEEPER_LEAGUE_ID: ${{ vars.SLEEPER_LEAGUE_ID }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$SCHEDULE" = "7,27,47 3-9 * * 2" ]; then
+            result=$(python check_new_week.py)
+          else
+            result="run=true"
+          fi
+          echo "$result"
+          echo "$result" >> "$GITHUB_OUTPUT"
+
       - name: Calculate standings
+        if: steps.check.outputs.run == 'true'
         env:
           SLEEPER_LEAGUE_ID: ${{ vars.SLEEPER_LEAGUE_ID }}
         run: python standings.py
 
       - name: Build Shoulda Coulda Woulda and Performance Awards
+        if: steps.check.outputs.run == 'true'
         env:
           SLEEPER_LEAGUE_ID: ${{ vars.SLEEPER_LEAGUE_ID }}
         run: python tools.py
 
       - name: Build weekly standings breakdown
+        if: steps.check.outputs.run == 'true'
         env:
           SLEEPER_LEAGUE_ID: ${{ vars.SLEEPER_LEAGUE_ID }}
         run: python weekly.py
 
       - name: Check website files
+        if: steps.check.outputs.run == 'true'
         run: ls -l ../static/custom-standings.json ../static/shoulda-coulda-woulda.json ../static/performance-awards.json ../static/weekly-standings.json
 
       - name: Commit results
+        if: steps.check.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

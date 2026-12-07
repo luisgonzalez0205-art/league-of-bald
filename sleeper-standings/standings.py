@@ -85,6 +85,22 @@ def load_config(path):
 # --------------------------------------------------------------------------
 # Which weeks count
 # --------------------------------------------------------------------------
+def week_is_final(season, week):
+    """True once every NFL game that week is over, so the week can count right after
+    Monday night instead of waiting for Sleeper to roll over to the next week.
+    The schedule endpoint isn't officially documented; if it fails, we just wait."""
+    url = f"https://api.sleeper.com/schedule/nfl/regular/{season}"
+    req = urllib.request.Request(url, headers={"User-Agent": "sleeper-custom-standings"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            games = [g for g in json.load(resp) if g.get("week") == week]
+        return bool(games) and all(g.get("status") in ("complete", "canceled", "cancelled")
+                                   for g in games)
+    except Exception as err:  # noqa: BLE001
+        print(f"Note: couldn't check the NFL schedule ({err})", file=sys.stderr)
+        return False
+
+
 def weeks_to_score(league, cfg):
     settings = league.get("settings", {})
     first = cfg["start_week"] or settings.get("start_week", 1)
@@ -104,7 +120,8 @@ def weeks_to_score(league, cfg):
             last = last_regular
         else:
             current = int(state.get("week") or 0)
-            last = current if cfg["include_current_week"] else current - 1
+            count_current = cfg["include_current_week"] or week_is_final(state["season"], current)
+            last = current if count_current else current - 1
             last = min(last, last_regular)
 
     return list(range(first, last + 1))
