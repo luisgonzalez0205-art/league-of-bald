@@ -4,6 +4,7 @@
 	import { Transactions, PowerRankings, HomePost} from '$lib/components';
 	import { getAvatarFromTeamManagers, getTeamFromTeamManagers } from '$lib/utils/helperFunctions/universalFunctions';
    	import WeeklyStandings from '$lib/WeeklyStandings.svelte';
+	import PlayoffPicture from '$lib/PlayoffPicture.svelte';
     const nflState = getNflState();
     const podiumsData = getAwards();
     const leagueTeamManagersData = getLeagueTeamManagers();
@@ -147,6 +148,7 @@
                 <HomePost />
             {/if}
         </div>
+        <PlayoffPicture />
    <WeeklyStandings title="Standings" />
         <PowerRankings />
     </div>
