@@ -13,9 +13,10 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
- "updated": "2026-12-03 14:31 UTC",
+ "updated": "2026-12-08 13:25 UTC",
  "award_types": [
   {
    "key": "money_shot",
@@ -3516,9 +3517,335 @@
     }
    ],
    "projections_available": true
+  },
+  {
+   "week": 13,
+   "awards": [
+    {
+     "key": "money_shot",
+     "emoji": "\ud83d\udcb0",
+     "title": "The Money Shot",
+     "description": "Highest-scoring starter of the week",
+     "roster_id": 3,
+     "team": "Copperfield",
+     "manager": "Rickrenova",
+     "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg",
+     "value": "43.90 pts",
+     "detail": "",
+     "player": {
+      "id": "6794",
+      "name": "Justin Jefferson",
+      "position": "WR",
+      "nfl_team": "MIN",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/6794.jpg"
+     }
+    },
+    {
+     "key": "taco",
+     "emoji": "\ud83c\udf2e",
+     "title": "The Taco",
+     "description": "Lowest team score of the week",
+     "roster_id": 2,
+     "team": "Mdots",
+     "manager": "Mdots",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
+     "value": "82.10 pts",
+     "detail": "",
+     "player": null
+    },
+    {
+     "key": "best_manager",
+     "emoji": "\ud83d\udd25",
+     "title": "Best Manager",
+     "description": "Highest share of their best possible lineup",
+     "roster_id": 6,
+     "team": "WATSON your ass",
+     "manager": "aboevan28",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/06373b9c4d2bd34037b2706546f99c1d",
+     "value": "100.0%",
+     "detail": "108.42 of a possible 108.42",
+     "player": null
+    },
+    {
+     "key": "worst_manager",
+     "emoji": "\ud83e\udd14",
+     "title": "Worst Manager",
+     "description": "Lowest share of their best possible lineup",
+     "roster_id": 2,
+     "team": "Mdots",
+     "manager": "Mdots",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
+     "value": "71.3%",
+     "detail": "82.10 of a possible 115.12",
+     "player": null
+    },
+    {
+     "key": "blowout",
+     "emoji": "\ud83d\ude02",
+     "title": "Biggest Blowout",
+     "description": "Largest margin of victory",
+     "roster_id": 3,
+     "team": "Copperfield",
+     "manager": "Rickrenova",
+     "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg",
+     "value": "+53.94",
+     "detail": "Beat Give Lamar his Flowers 173.96 to 120.02",
+     "player": null
+    },
+    {
+     "key": "narrow",
+     "emoji": "\ud83d\ude31",
+     "title": "Narrow Victory",
+     "description": "Smallest margin of victory",
+     "roster_id": 6,
+     "team": "WATSON your ass",
+     "manager": "aboevan28",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/06373b9c4d2bd34037b2706546f99c1d",
+     "value": "+13.00",
+     "detail": "Beat WetDogShit 108.42 to 95.42",
+     "player": null
+    },
+    {
+     "key": "overachiever",
+     "emoji": "\ud83e\udd13",
+     "title": "Overachiever",
+     "description": "Beat their projection by the most",
+     "roster_id": 3,
+     "team": "Copperfield",
+     "manager": "Rickrenova",
+     "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg",
+     "value": "+70.86",
+     "detail": "Scored 173.96, projected 103.10",
+     "player": null
+    },
+    {
+     "key": "below",
+     "emoji": "\ud83d\udc80",
+     "title": "Below Expectation",
+     "description": "Fell furthest short of their projection",
+     "roster_id": 2,
+     "team": "Mdots",
+     "manager": "Mdots",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
+     "value": "-46.21",
+     "detail": "Scored 82.10, projected 128.31",
+     "player": null
+    },
+    {
+     "key": "best_qb",
+     "emoji": "\u2b50",
+     "title": "Best QB",
+     "description": "Top-scoring starting QB",
+     "roster_id": 4,
+     "team": "Kershaw",
+     "manager": "MFitz10",
+     "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
+     "value": "33.76 pts",
+     "detail": "",
+     "player": {
+      "id": "6804",
+      "name": "Jordan Love",
+      "position": "QB",
+      "nfl_team": "GB",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/6804.jpg"
+     }
+    },
+    {
+     "key": "best_rb",
+     "emoji": "\u2b50",
+     "title": "Best RB",
+     "description": "Top-scoring starting RB",
+     "roster_id": 8,
+     "team": "Give Lamar his Flowers",
+     "manager": "Bernie55",
+     "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg",
+     "value": "28.00 pts",
+     "detail": "",
+     "player": {
+      "id": "9753",
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "nfl_team": "SEA",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/9753.jpg"
+     }
+    },
+    {
+     "key": "best_wr",
+     "emoji": "\u2b50",
+     "title": "Best WR",
+     "description": "Top-scoring starting WR",
+     "roster_id": 3,
+     "team": "Copperfield",
+     "manager": "Rickrenova",
+     "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg",
+     "value": "43.90 pts",
+     "detail": "",
+     "player": {
+      "id": "6794",
+      "name": "Justin Jefferson",
+      "position": "WR",
+      "nfl_team": "MIN",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/6794.jpg"
+     }
+    },
+    {
+     "key": "best_te",
+     "emoji": "\u2b50",
+     "title": "Best TE",
+     "description": "Top-scoring starting TE",
+     "roster_id": 4,
+     "team": "Kershaw",
+     "manager": "MFitz10",
+     "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
+     "value": "18.70 pts",
+     "detail": "",
+     "player": {
+      "id": "8131",
+      "name": "Isaiah Likely",
+      "position": "TE",
+      "nfl_team": "NYG",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/8131.jpg"
+     }
+    },
+    {
+     "key": "bench_qb",
+     "emoji": "\ud83d\udc40",
+     "title": "Benchwarmer QB",
+     "description": "Top-scoring benched QB",
+     "roster_id": 2,
+     "team": "Mdots",
+     "manager": "Mdots",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
+     "value": "40.32 pts",
+     "detail": "",
+     "player": {
+      "id": "8183",
+      "name": "Brock Purdy",
+      "position": "QB",
+      "nfl_team": "SF",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/8183.jpg"
+     }
+    },
+    {
+     "key": "bench_rb",
+     "emoji": "\ud83d\udc40",
+     "title": "Benchwarmer RB",
+     "description": "Top-scoring benched RB",
+     "roster_id": 12,
+     "team": "Thunder Lips ",
+     "manager": "Thunder_Lips",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c",
+     "value": "14.50 pts",
+     "detail": "",
+     "player": {
+      "id": "11586",
+      "name": "Blake Corum",
+      "position": "RB",
+      "nfl_team": "LAR",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/11586.jpg"
+     }
+    },
+    {
+     "key": "bench_wr",
+     "emoji": "\ud83d\udc40",
+     "title": "Benchwarmer WR",
+     "description": "Top-scoring benched WR",
+     "roster_id": 10,
+     "team": "TheBurdenOfProof",
+     "manager": "JimLacko",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab",
+     "value": "16.60 pts",
+     "detail": "",
+     "player": {
+      "id": "9500",
+      "name": "Josh Downs",
+      "position": "WR",
+      "nfl_team": "KC",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/9500.jpg"
+     }
+    },
+    {
+     "key": "bench_te",
+     "emoji": "\ud83d\udc40",
+     "title": "Benchwarmer TE",
+     "description": "Top-scoring benched TE",
+     "roster_id": 2,
+     "team": "Mdots",
+     "manager": "Mdots",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
+     "value": "11.30 pts",
+     "detail": "",
+     "player": {
+      "id": "3214",
+      "name": "Hunter Henry",
+      "position": "TE",
+      "nfl_team": "NE",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/3214.jpg"
+     }
+    },
+    {
+     "key": "bench_points",
+     "emoji": "\ud83c\udf46",
+     "title": "The Ron Jeremy Performance Award",
+     "description": "Most points left on the bench",
+     "roster_id": 2,
+     "team": "Mdots",
+     "manager": "Mdots",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
+     "value": "69.12 pts on the bench",
+     "detail": "",
+     "player": null
+    }
+   ],
+   "projections_available": true
   }
  ],
  "tallies": [
+  {
+   "roster_id": 2,
+   "team": "Mdots",
+   "manager": "Mdots",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
+   "total": 24,
+   "counts": {
+    "overachiever": 3,
+    "best_te": 2,
+    "bench_te": 3,
+    "bench_points": 3,
+    "best_wr": 2,
+    "money_shot": 2,
+    "best_rb": 2,
+    "bench_qb": 2,
+    "bench_rb": 1,
+    "best_manager": 1,
+    "taco": 1,
+    "worst_manager": 1,
+    "below": 1
+   }
+  },
+  {
+   "roster_id": 3,
+   "team": "Copperfield",
+   "manager": "Rickrenova",
+   "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg",
+   "total": 23,
+   "counts": {
+    "worst_manager": 2,
+    "narrow": 1,
+    "bench_qb": 2,
+    "taco": 3,
+    "below": 3,
+    "overachiever": 2,
+    "best_te": 1,
+    "bench_te": 2,
+    "bench_points": 1,
+    "best_manager": 1,
+    "best_wr": 2,
+    "best_qb": 1,
+    "money_shot": 1,
+    "blowout": 1
+   }
+  },
   {
    "roster_id": 1,
    "team": "The 2nd WCE",
@@ -3540,34 +3867,13 @@
    }
   },
   {
-   "roster_id": 3,
-   "team": "Copperfield",
-   "manager": "Rickrenova",
-   "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg",
-   "total": 19,
-   "counts": {
-    "worst_manager": 2,
-    "narrow": 1,
-    "bench_qb": 2,
-    "taco": 3,
-    "below": 3,
-    "overachiever": 1,
-    "best_te": 1,
-    "bench_te": 2,
-    "bench_points": 1,
-    "best_manager": 1,
-    "best_wr": 1,
-    "best_qb": 1
-   }
-  },
-  {
    "roster_id": 6,
    "team": "WATSON your ass",
    "manager": "aboevan28",
    "avatar": "https://sleepercdn.com/avatars/thumbs/06373b9c4d2bd34037b2706546f99c1d",
-   "total": 19,
+   "total": 21,
    "counts": {
-    "best_manager": 2,
+    "best_manager": 3,
     "blowout": 1,
     "overachiever": 1,
     "best_wr": 1,
@@ -3577,26 +3883,27 @@
     "below": 3,
     "worst_manager": 2,
     "bench_wr": 1,
-    "best_rb": 1
+    "best_rb": 1,
+    "narrow": 1
    }
   },
   {
-   "roster_id": 2,
-   "team": "Mdots",
-   "manager": "Mdots",
-   "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
-   "total": 18,
+   "roster_id": 4,
+   "team": "Kershaw",
+   "manager": "MFitz10",
+   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
+   "total": 19,
    "counts": {
-    "overachiever": 3,
-    "best_te": 2,
-    "bench_te": 2,
+    "worst_manager": 2,
+    "best_te": 7,
+    "bench_te": 1,
+    "blowout": 1,
+    "money_shot": 1,
+    "best_wr": 1,
     "bench_points": 2,
-    "best_wr": 2,
-    "money_shot": 2,
-    "best_rb": 2,
     "bench_qb": 1,
-    "bench_rb": 1,
-    "best_manager": 1
+    "bench_wr": 2,
+    "best_qb": 1
    }
   },
   {
@@ -3618,21 +3925,25 @@
    }
   },
   {
-   "roster_id": 4,
-   "team": "Kershaw",
-   "manager": "MFitz10",
-   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
-   "total": 17,
+   "roster_id": 10,
+   "team": "TheBurdenOfProof",
+   "manager": "JimLacko",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab",
+   "total": 18,
    "counts": {
-    "worst_manager": 2,
-    "best_te": 6,
-    "bench_te": 1,
-    "blowout": 1,
-    "money_shot": 1,
-    "best_wr": 1,
-    "bench_points": 2,
+    "taco": 1,
+    "below": 1,
+    "worst_manager": 1,
     "bench_qb": 1,
-    "bench_wr": 2
+    "narrow": 2,
+    "best_manager": 1,
+    "overachiever": 3,
+    "best_wr": 1,
+    "bench_te": 1,
+    "money_shot": 2,
+    "best_qb": 2,
+    "bench_rb": 1,
+    "bench_wr": 1
    }
   },
   {
@@ -3656,24 +3967,21 @@
    }
   },
   {
-   "roster_id": 10,
-   "team": "TheBurdenOfProof",
-   "manager": "JimLacko",
-   "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab",
-   "total": 17,
+   "roster_id": 12,
+   "team": "Thunder Lips ",
+   "manager": "Thunder_Lips",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c",
+   "total": 16,
    "counts": {
+    "narrow": 3,
+    "best_manager": 2,
+    "best_rb": 2,
+    "bench_rb": 3,
     "taco": 1,
-    "below": 1,
-    "worst_manager": 1,
+    "blowout": 1,
+    "worst_manager": 2,
     "bench_qb": 1,
-    "narrow": 2,
-    "best_manager": 1,
-    "overachiever": 3,
-    "best_wr": 1,
-    "bench_te": 1,
-    "money_shot": 2,
-    "best_qb": 2,
-    "bench_rb": 1
+    "bench_points": 1
    }
   },
   {
@@ -3696,21 +4004,19 @@
    }
   },
   {
-   "roster_id": 12,
-   "team": "Thunder Lips ",
-   "manager": "Thunder_Lips",
-   "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c",
-   "total": 15,
+   "roster_id": 8,
+   "team": "Give Lamar his Flowers",
+   "manager": "Bernie55",
+   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg",
+   "total": 14,
    "counts": {
-    "narrow": 3,
-    "best_manager": 2,
-    "best_rb": 2,
-    "bench_rb": 2,
-    "taco": 1,
-    "blowout": 1,
-    "worst_manager": 2,
-    "bench_qb": 1,
-    "bench_points": 1
+    "money_shot": 2,
+    "best_rb": 5,
+    "bench_wr": 1,
+    "bench_te": 2,
+    "narrow": 2,
+    "bench_rb": 1,
+    "best_wr": 1
    }
   },
   {
@@ -3729,22 +4035,6 @@
     "best_qb": 1,
     "narrow": 1,
     "taco": 1
-   }
-  },
-  {
-   "roster_id": 8,
-   "team": "Give Lamar his Flowers",
-   "manager": "Bernie55",
-   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg",
-   "total": 13,
-   "counts": {
-    "money_shot": 2,
-    "best_rb": 4,
-    "bench_wr": 1,
-    "bench_te": 2,
-    "narrow": 2,
-    "bench_rb": 1,
-    "best_wr": 1
    }
   }
  ]

@@ -1,21 +1,21 @@
 # Legend of Bald — 2026 Custom Standings
 
-Through **Week 12** · updated 2026-12-03 14:31 UTC
+Through **Week 13** · updated 2026-12-08 13:25 UTC
 
 | # | Team | Manager | VP | H2H | Non-Opp | All-Play | AP % | PF | PA |
 |---|------|---------|---:|:---:|:---:|:---:|---:|---:|---:|
-| 1 | junejune | junejune | 154 | 10-2 | 94-26 | 104-28 | 0.788 | 1828.44 | 1312.42 |
-| 2 | The 2nd WCE | luis | 127 | 9-3 | 73-47 | 82-50 | 0.621 | 1643.94 | 1434.12 |
-| 3 | Honeydewshuffle | Honeydewshuffle7 | 115 | 7-5 | 73-47 | 80-52 | 0.606 | 1593.86 | 1500.06 |
-| 4 | TheBurdenOfProof | JimLacko | 113 | 9-3 | 59-61 | 68-64 | 0.515 | 1524.70 | 1377.32 |
-| 5 | Give Lamar his Flowers | Bernie55 | 112 | 7-5 | 70-50 | 77-55 | 0.583 | 1567.74 | 1371.16 |
-| 6 | Mdots | Mdots | 108 | 5-7 | 78-42 | 83-49 | 0.629 | 1679.22 | 1580.84 |
-| 7 | Kershaw | MFitz10 | 95 | 5-7 | 65-55 | 70-62 | 0.530 | 1544.02 | 1692.14 |
-| 8 | 2 Drakes Sutton Cock  | 2Legit2QuitFantasy | 86 | 5-7 | 56-64 | 61-71 | 0.462 | 1437.32 | 1640.90 |
-| 9 | Thunder Lips  | Thunder_Lips | 75 | 5-7 | 45-75 | 50-82 | 0.379 | 1331.24 | 1488.86 |
-| 10 | WATSON your ass | aboevan28 | 69 | 3-9 | 51-69 | 54-78 | 0.409 | 1406.22 | 1565.82 |
-| 11 | Copperfield | Rickrenova | 65 | 4-8 | 41-79 | 45-87 | 0.341 | 1318.68 | 1563.80 |
-| 12 | WetDogShit | stanwaffles | 33 | 3-9 | 15-105 | 18-114 | 0.136 | 1133.56 | 1481.50 |
+| 1 | junejune | junejune | 167 | 11-2 | 101-29 | 112-31 | 0.783 | 1954.42 | 1411.70 |
+| 2 | The 2nd WCE | luis | 142 | 10-3 | 82-48 | 92-51 | 0.643 | 1780.58 | 1549.80 |
+| 3 | Give Lamar his Flowers | Bernie55 | 118 | 7-6 | 76-54 | 83-60 | 0.580 | 1687.76 | 1545.12 |
+| 4 | TheBurdenOfProof | JimLacko | 118 | 9-4 | 64-66 | 73-70 | 0.510 | 1640.38 | 1513.96 |
+| 5 | Honeydewshuffle | Honeydewshuffle7 | 116 | 7-6 | 74-56 | 81-62 | 0.566 | 1678.22 | 1633.02 |
+| 6 | Kershaw | MFitz10 | 109 | 6-7 | 73-57 | 79-64 | 0.552 | 1676.98 | 1776.50 |
+| 7 | Mdots | Mdots | 108 | 5-8 | 78-52 | 83-60 | 0.580 | 1761.32 | 1706.54 |
+| 8 | 2 Drakes Sutton Cock  | 2Legit2QuitFantasy | 98 | 6-7 | 62-68 | 68-75 | 0.475 | 1563.02 | 1723.00 |
+| 9 | Copperfield | Rickrenova | 81 | 5-8 | 51-79 | 56-87 | 0.392 | 1492.64 | 1683.82 |
+| 10 | WATSON your ass | aboevan28 | 78 | 4-9 | 54-76 | 58-85 | 0.406 | 1514.64 | 1661.24 |
+| 11 | Thunder Lips  | Thunder_Lips | 78 | 5-8 | 48-82 | 53-90 | 0.371 | 1430.52 | 1614.84 |
+| 12 | WetDogShit | stanwaffles | 35 | 3-10 | 17-113 | 20-123 | 0.140 | 1228.98 | 1589.92 |
 
 ## Scoring rules
 
