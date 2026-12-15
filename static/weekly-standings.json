@@ -14,9 +14,10 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
- "updated": "2026-12-10 02:26 UTC",
+ "updated": "2026-12-15 15:11 UTC",
  "scoring": {
   "h2h_win": 6.0,
   "h2h_tie": 3.0,
@@ -44,28 +45,10 @@
    "avatar": "https://sleepercdn.com/avatars/thumbs/cc523656571fca27ed243976d06fe044"
   },
   {
-   "roster_id": 8,
-   "team": "Give Lamar his Flowers",
-   "manager": "Bernie55",
-   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg"
-  },
-  {
    "roster_id": 10,
    "team": "TheBurdenOfProof",
    "manager": "JimLacko",
    "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab"
-  },
-  {
-   "roster_id": 9,
-   "team": "Honeydewshuffle",
-   "manager": "Honeydewshuffle7",
-   "avatar": "https://sleepercdn.com/avatars/thumbs/231432c081e403f0e263b07c31c1ac77"
-  },
-  {
-   "roster_id": 4,
-   "team": "Kershaw",
-   "manager": "MFitz10",
-   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg"
   },
   {
    "roster_id": 2,
@@ -74,22 +57,40 @@
    "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi"
   },
   {
+   "roster_id": 4,
+   "team": "Kershaw",
+   "manager": "MFitz10",
+   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg"
+  },
+  {
+   "roster_id": 8,
+   "team": "Give Lamar his Flowers",
+   "manager": "Bernie55",
+   "avatar": "https://sleepercdn.com/uploads/47576c877fccba235291b1af94334e2b.jpg"
+  },
+  {
+   "roster_id": 9,
+   "team": "Honeydewshuffle",
+   "manager": "Honeydewshuffle7",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/231432c081e403f0e263b07c31c1ac77"
+  },
+  {
    "roster_id": 11,
    "team": "2 Drakes Sutton Cock ",
    "manager": "2Legit2QuitFantasy",
    "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909"
   },
   {
-   "roster_id": 3,
-   "team": "Copperfield",
-   "manager": "Rickrenova",
-   "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg"
-  },
-  {
    "roster_id": 6,
    "team": "WATSON your ass",
    "manager": "aboevan28",
    "avatar": "https://sleepercdn.com/avatars/thumbs/06373b9c4d2bd34037b2706546f99c1d"
+  },
+  {
+   "roster_id": 3,
+   "team": "Copperfield",
+   "manager": "Rickrenova",
+   "avatar": "https://sleepercdn.com/uploads/f5a90b1ef5e01fbd475535bf70c30f13.jpg"
   },
   {
    "roster_id": 12,
@@ -3313,6 +3314,253 @@
      "total_vp": 108.0,
      "place": 7,
      "place_change": -1
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "median": 123.29,
+   "high": 173.76,
+   "rows": [
+    {
+     "roster_id": 10,
+     "points": 173.76,
+     "score_rank": 1,
+     "opponent": 7,
+     "opp_points": 164.34,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 10,
+      "l": 0,
+      "t": 0
+     },
+     "non_opp_vp": 10.0,
+     "bonus_vp": 0.0,
+     "vp": 16.0,
+     "total_vp": 134.0,
+     "place": 3,
+     "place_change": 1
+    },
+    {
+     "roster_id": 2,
+     "points": 166.48,
+     "score_rank": 2,
+     "opponent": 12,
+     "opp_points": 111.74,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 15.0,
+     "total_vp": 123.0,
+     "place": 4,
+     "place_change": 3
+    },
+    {
+     "roster_id": 4,
+     "points": 155.58,
+     "score_rank": 4,
+     "opponent": 8,
+     "opp_points": 96.06,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 7,
+      "l": 3,
+      "t": 0
+     },
+     "non_opp_vp": 7.0,
+     "bonus_vp": 0.0,
+     "vp": 13.0,
+     "total_vp": 122.0,
+     "place": 5,
+     "place_change": 1
+    },
+    {
+     "roster_id": 11,
+     "points": 141.76,
+     "score_rank": 5,
+     "opponent": 3,
+     "opp_points": 116.78,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 6,
+      "l": 4,
+      "t": 0
+     },
+     "non_opp_vp": 6.0,
+     "bonus_vp": 0.0,
+     "vp": 12.0,
+     "total_vp": 110.0,
+     "place": 8,
+     "place_change": 0
+    },
+    {
+     "roster_id": 6,
+     "points": 128.0,
+     "score_rank": 6,
+     "opponent": 1,
+     "opp_points": 118.58,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 11.0,
+     "total_vp": 89.0,
+     "place": 9,
+     "place_change": 1
+    },
+    {
+     "roster_id": 7,
+     "points": 164.34,
+     "score_rank": 3,
+     "opponent": 10,
+     "opp_points": 173.76,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 9,
+      "l": 1,
+      "t": 0
+     },
+     "non_opp_vp": 9.0,
+     "bonus_vp": 0.0,
+     "vp": 9.0,
+     "total_vp": 176.0,
+     "place": 1,
+     "place_change": 0
+    },
+    {
+     "roster_id": 5,
+     "points": 87.66,
+     "score_rank": 11,
+     "opponent": 9,
+     "opp_points": 78.6,
+     "result": "W",
+     "h2h_vp": 6.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 6.0,
+     "total_vp": 41.0,
+     "place": 12,
+     "place_change": 0
+    },
+    {
+     "roster_id": 1,
+     "points": 118.58,
+     "score_rank": 7,
+     "opponent": 6,
+     "opp_points": 128.0,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 5,
+      "l": 5,
+      "t": 0
+     },
+     "non_opp_vp": 5.0,
+     "bonus_vp": 0.0,
+     "vp": 5.0,
+     "total_vp": 147.0,
+     "place": 2,
+     "place_change": 0
+    },
+    {
+     "roster_id": 3,
+     "points": 116.78,
+     "score_rank": 8,
+     "opponent": 11,
+     "opp_points": 141.76,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 4,
+      "l": 6,
+      "t": 0
+     },
+     "non_opp_vp": 4.0,
+     "bonus_vp": 0.0,
+     "vp": 4.0,
+     "total_vp": 85.0,
+     "place": 10,
+     "place_change": -1
+    },
+    {
+     "roster_id": 12,
+     "points": 111.74,
+     "score_rank": 9,
+     "opponent": 2,
+     "opp_points": 166.48,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 3,
+      "l": 7,
+      "t": 0
+     },
+     "non_opp_vp": 3.0,
+     "bonus_vp": 0.0,
+     "vp": 3.0,
+     "total_vp": 81.0,
+     "place": 11,
+     "place_change": 0
+    },
+    {
+     "roster_id": 8,
+     "points": 96.06,
+     "score_rank": 10,
+     "opponent": 4,
+     "opp_points": 155.58,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 2,
+      "l": 8,
+      "t": 0
+     },
+     "non_opp_vp": 2.0,
+     "bonus_vp": 0.0,
+     "vp": 2.0,
+     "total_vp": 120.0,
+     "place": 6,
+     "place_change": -3
+    },
+    {
+     "roster_id": 9,
+     "points": 78.6,
+     "score_rank": 12,
+     "opponent": 5,
+     "opp_points": 87.66,
+     "result": "L",
+     "h2h_vp": 0.0,
+     "non_opp": {
+      "w": 0,
+      "l": 10,
+      "t": 0
+     },
+     "non_opp_vp": 0.0,
+     "bonus_vp": 0.0,
+     "vp": 0.0,
+     "total_vp": 116.0,
+     "place": 7,
+     "place_change": -2
     }
    ]
   }

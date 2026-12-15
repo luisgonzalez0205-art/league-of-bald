@@ -14,9 +14,10 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
- "updated": "2026-12-10 02:26 UTC",
+ "updated": "2026-12-15 15:11 UTC",
  "award_types": [
   {
    "key": "money_shot",
@@ -3798,6 +3799,287 @@
     }
    ],
    "projections_available": true
+  },
+  {
+   "week": 14,
+   "awards": [
+    {
+     "key": "money_shot",
+     "emoji": "\ud83d\udcb0",
+     "title": "The Money Shot",
+     "description": "Highest-scoring starter of the week",
+     "roster_id": 7,
+     "team": "junejune",
+     "manager": "junejune",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/6f8af62ac9aab14a8e6bfd4149235469",
+     "value": "44.14 pts",
+     "detail": "",
+     "player": {
+      "id": "4984",
+      "name": "Josh Allen",
+      "position": "QB",
+      "nfl_team": "BUF",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/4984.jpg"
+     }
+    },
+    {
+     "key": "taco",
+     "emoji": "\ud83c\udf2e",
+     "title": "The Taco",
+     "description": "Lowest team score of the week",
+     "roster_id": 9,
+     "team": "Honeydewshuffle",
+     "manager": "Honeydewshuffle7",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/231432c081e403f0e263b07c31c1ac77",
+     "value": "78.60 pts",
+     "detail": "",
+     "player": null
+    },
+    {
+     "key": "best_manager",
+     "emoji": "\ud83d\udd25",
+     "title": "Best Manager",
+     "description": "Highest share of their best possible lineup",
+     "roster_id": 4,
+     "team": "Kershaw",
+     "manager": "MFitz10",
+     "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
+     "value": "100.0%",
+     "detail": "155.58 of a possible 155.58",
+     "player": null
+    },
+    {
+     "key": "worst_manager",
+     "emoji": "\ud83e\udd14",
+     "title": "Worst Manager",
+     "description": "Lowest share of their best possible lineup",
+     "roster_id": 5,
+     "team": "WetDogShit",
+     "manager": "stanwaffles",
+     "avatar": "https://sleepercdn.com/uploads/ac924100cf478be8980de109bd090009.jpg",
+     "value": "79.0%",
+     "detail": "87.66 of a possible 110.98",
+     "player": null
+    },
+    {
+     "key": "blowout",
+     "emoji": "\ud83d\ude02",
+     "title": "Biggest Blowout",
+     "description": "Largest margin of victory",
+     "roster_id": 4,
+     "team": "Kershaw",
+     "manager": "MFitz10",
+     "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
+     "value": "+59.52",
+     "detail": "Beat Give Lamar his Flowers 155.58 to 96.06",
+     "player": null
+    },
+    {
+     "key": "narrow",
+     "emoji": "\ud83d\ude31",
+     "title": "Narrow Victory",
+     "description": "Smallest margin of victory",
+     "roster_id": 5,
+     "team": "WetDogShit",
+     "manager": "stanwaffles",
+     "avatar": "https://sleepercdn.com/uploads/ac924100cf478be8980de109bd090009.jpg",
+     "value": "+9.06",
+     "detail": "Beat Honeydewshuffle 87.66 to 78.60",
+     "player": null
+    },
+    {
+     "key": "overachiever",
+     "emoji": "\ud83e\udd13",
+     "title": "Overachiever",
+     "description": "Beat their projection by the most",
+     "roster_id": 10,
+     "team": "TheBurdenOfProof",
+     "manager": "JimLacko",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab",
+     "value": "+63.78",
+     "detail": "Scored 173.76, projected 109.98",
+     "player": null
+    },
+    {
+     "key": "below",
+     "emoji": "\ud83d\udc80",
+     "title": "Below Expectation",
+     "description": "Fell furthest short of their projection",
+     "roster_id": 9,
+     "team": "Honeydewshuffle",
+     "manager": "Honeydewshuffle7",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/231432c081e403f0e263b07c31c1ac77",
+     "value": "-30.90",
+     "detail": "Scored 78.60, projected 109.50",
+     "player": null
+    },
+    {
+     "key": "best_qb",
+     "emoji": "\u2b50",
+     "title": "Best QB",
+     "description": "Top-scoring starting QB",
+     "roster_id": 7,
+     "team": "junejune",
+     "manager": "junejune",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/6f8af62ac9aab14a8e6bfd4149235469",
+     "value": "44.14 pts",
+     "detail": "",
+     "player": {
+      "id": "4984",
+      "name": "Josh Allen",
+      "position": "QB",
+      "nfl_team": "BUF",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/4984.jpg"
+     }
+    },
+    {
+     "key": "best_rb",
+     "emoji": "\u2b50",
+     "title": "Best RB",
+     "description": "Top-scoring starting RB",
+     "roster_id": 7,
+     "team": "junejune",
+     "manager": "junejune",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/6f8af62ac9aab14a8e6bfd4149235469",
+     "value": "41.00 pts",
+     "detail": "",
+     "player": {
+      "id": "7594",
+      "name": "Chuba Hubbard",
+      "position": "RB",
+      "nfl_team": "CAR",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/7594.jpg"
+     }
+    },
+    {
+     "key": "best_wr",
+     "emoji": "\u2b50",
+     "title": "Best WR",
+     "description": "Top-scoring starting WR",
+     "roster_id": 11,
+     "team": "2 Drakes Sutton Cock ",
+     "manager": "2Legit2QuitFantasy",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
+     "value": "43.60 pts",
+     "detail": "",
+     "player": {
+      "id": "9488",
+      "name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "nfl_team": "SEA",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/9488.jpg"
+     }
+    },
+    {
+     "key": "best_te",
+     "emoji": "\u2b50",
+     "title": "Best TE",
+     "description": "Top-scoring starting TE",
+     "roster_id": 2,
+     "team": "Mdots",
+     "manager": "Mdots",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
+     "value": "24.50 pts",
+     "detail": "",
+     "player": {
+      "id": "1466",
+      "name": "Travis Kelce",
+      "position": "TE",
+      "nfl_team": "KC",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/1466.jpg"
+     }
+    },
+    {
+     "key": "bench_qb",
+     "emoji": "\ud83d\udc40",
+     "title": "Benchwarmer QB",
+     "description": "Top-scoring benched QB",
+     "roster_id": 5,
+     "team": "WetDogShit",
+     "manager": "stanwaffles",
+     "avatar": "https://sleepercdn.com/uploads/ac924100cf478be8980de109bd090009.jpg",
+     "value": "39.58 pts",
+     "detail": "",
+     "player": {
+      "id": "6797",
+      "name": "Justin Herbert",
+      "position": "QB",
+      "nfl_team": "LAC",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/6797.jpg"
+     }
+    },
+    {
+     "key": "bench_rb",
+     "emoji": "\ud83d\udc40",
+     "title": "Benchwarmer RB",
+     "description": "Top-scoring benched RB",
+     "roster_id": 10,
+     "team": "TheBurdenOfProof",
+     "manager": "JimLacko",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab",
+     "value": "15.90 pts",
+     "detail": "",
+     "player": {
+      "id": "12533",
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "nfl_team": "WAS",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/12533.jpg"
+     }
+    },
+    {
+     "key": "bench_wr",
+     "emoji": "\ud83d\udc40",
+     "title": "Benchwarmer WR",
+     "description": "Top-scoring benched WR",
+     "roster_id": 11,
+     "team": "2 Drakes Sutton Cock ",
+     "manager": "2Legit2QuitFantasy",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
+     "value": "19.70 pts",
+     "detail": "",
+     "player": {
+      "id": "10213",
+      "name": "Tre Tucker",
+      "position": "WR",
+      "nfl_team": "LV",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/10213.jpg"
+     }
+    },
+    {
+     "key": "bench_te",
+     "emoji": "\ud83d\udc40",
+     "title": "Benchwarmer TE",
+     "description": "Top-scoring benched TE",
+     "roster_id": 11,
+     "team": "2 Drakes Sutton Cock ",
+     "manager": "2Legit2QuitFantasy",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
+     "value": "9.40 pts",
+     "detail": "",
+     "player": {
+      "id": "12498",
+      "name": "Mason Taylor",
+      "position": "TE",
+      "nfl_team": "NYJ",
+      "image": "https://sleepercdn.com/content/nfl/players/thumb/12498.jpg"
+     }
+    },
+    {
+     "key": "bench_points",
+     "emoji": "\ud83c\udf46",
+     "title": "The Ron Jeremy Performance Award",
+     "description": "Most points left on the bench",
+     "roster_id": 7,
+     "team": "junejune",
+     "manager": "junejune",
+     "avatar": "https://sleepercdn.com/avatars/thumbs/6f8af62ac9aab14a8e6bfd4149235469",
+     "value": "75.38 pts on the bench",
+     "detail": "",
+     "player": null
+    }
+   ],
+   "projections_available": true
   }
  ],
  "tallies": [
@@ -3806,10 +4088,10 @@
    "team": "Mdots",
    "manager": "Mdots",
    "avatar": "https://sleepercdn.com/avatars/thumbs/nfl_phi",
-   "total": 24,
+   "total": 25,
    "counts": {
     "overachiever": 3,
-    "best_te": 2,
+    "best_te": 3,
     "bench_te": 3,
     "bench_points": 3,
     "best_wr": 2,
@@ -3867,6 +4149,44 @@
    }
   },
   {
+   "roster_id": 7,
+   "team": "junejune",
+   "manager": "junejune",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/6f8af62ac9aab14a8e6bfd4149235469",
+   "total": 22,
+   "counts": {
+    "money_shot": 3,
+    "best_qb": 3,
+    "bench_qb": 2,
+    "bench_points": 2,
+    "best_manager": 2,
+    "best_rb": 3,
+    "blowout": 3,
+    "bench_wr": 2,
+    "best_wr": 2
+   }
+  },
+  {
+   "roster_id": 4,
+   "team": "Kershaw",
+   "manager": "MFitz10",
+   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
+   "total": 21,
+   "counts": {
+    "worst_manager": 2,
+    "best_te": 7,
+    "bench_te": 1,
+    "blowout": 2,
+    "money_shot": 1,
+    "best_wr": 1,
+    "bench_points": 2,
+    "bench_qb": 1,
+    "bench_wr": 2,
+    "best_qb": 1,
+    "best_manager": 1
+   }
+  },
+  {
    "roster_id": 6,
    "team": "WATSON your ass",
    "manager": "aboevan28",
@@ -3888,48 +4208,11 @@
    }
   },
   {
-   "roster_id": 4,
-   "team": "Kershaw",
-   "manager": "MFitz10",
-   "avatar": "https://sleepercdn.com/uploads/b9b9725a3f86df4124b49727740cd986.jpg",
-   "total": 19,
-   "counts": {
-    "worst_manager": 2,
-    "best_te": 7,
-    "bench_te": 1,
-    "blowout": 1,
-    "money_shot": 1,
-    "best_wr": 1,
-    "bench_points": 2,
-    "bench_qb": 1,
-    "bench_wr": 2,
-    "best_qb": 1
-   }
-  },
-  {
-   "roster_id": 7,
-   "team": "junejune",
-   "manager": "junejune",
-   "avatar": "https://sleepercdn.com/avatars/thumbs/6f8af62ac9aab14a8e6bfd4149235469",
-   "total": 18,
-   "counts": {
-    "money_shot": 2,
-    "best_qb": 2,
-    "bench_qb": 2,
-    "bench_points": 1,
-    "best_manager": 2,
-    "best_rb": 2,
-    "blowout": 3,
-    "bench_wr": 2,
-    "best_wr": 2
-   }
-  },
-  {
    "roster_id": 10,
    "team": "TheBurdenOfProof",
    "manager": "JimLacko",
    "avatar": "https://sleepercdn.com/avatars/thumbs/1d390dc15f19c55d4e5ec5efc7256eab",
-   "total": 18,
+   "total": 20,
    "counts": {
     "taco": 1,
     "below": 1,
@@ -3937,12 +4220,12 @@
     "bench_qb": 1,
     "narrow": 2,
     "best_manager": 1,
-    "overachiever": 3,
+    "overachiever": 4,
     "best_wr": 1,
     "bench_te": 1,
     "money_shot": 2,
     "best_qb": 2,
-    "bench_rb": 1,
+    "bench_rb": 2,
     "bench_wr": 1
    }
   },
@@ -3951,7 +4234,7 @@
    "team": "Honeydewshuffle",
    "manager": "Honeydewshuffle7",
    "avatar": "https://sleepercdn.com/avatars/thumbs/231432c081e403f0e263b07c31c1ac77",
-   "total": 17,
+   "total": 19,
    "counts": {
     "best_te": 3,
     "bench_te": 2,
@@ -3961,9 +4244,49 @@
     "best_qb": 1,
     "bench_wr": 1,
     "blowout": 2,
-    "below": 1,
+    "below": 2,
     "best_manager": 1,
-    "overachiever": 1
+    "overachiever": 1,
+    "taco": 1
+   }
+  },
+  {
+   "roster_id": 5,
+   "team": "WetDogShit",
+   "manager": "stanwaffles",
+   "avatar": "https://sleepercdn.com/uploads/ac924100cf478be8980de109bd090009.jpg",
+   "total": 18,
+   "counts": {
+    "best_rb": 1,
+    "taco": 2,
+    "below": 2,
+    "worst_manager": 4,
+    "bench_wr": 1,
+    "bench_te": 1,
+    "bench_points": 1,
+    "blowout": 1,
+    "best_manager": 2,
+    "bench_qb": 2,
+    "narrow": 1
+   }
+  },
+  {
+   "roster_id": 11,
+   "team": "2 Drakes Sutton Cock ",
+   "manager": "2Legit2QuitFantasy",
+   "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
+   "total": 17,
+   "counts": {
+    "bench_wr": 4,
+    "best_wr": 4,
+    "blowout": 1,
+    "bench_qb": 2,
+    "money_shot": 1,
+    "overachiever": 1,
+    "best_qb": 1,
+    "narrow": 1,
+    "taco": 1,
+    "bench_te": 1
    }
   },
   {
@@ -3985,25 +4308,6 @@
    }
   },
   {
-   "roster_id": 5,
-   "team": "WetDogShit",
-   "manager": "stanwaffles",
-   "avatar": "https://sleepercdn.com/uploads/ac924100cf478be8980de109bd090009.jpg",
-   "total": 15,
-   "counts": {
-    "best_rb": 1,
-    "taco": 2,
-    "below": 2,
-    "worst_manager": 3,
-    "bench_wr": 1,
-    "bench_te": 1,
-    "bench_points": 1,
-    "blowout": 1,
-    "best_manager": 2,
-    "bench_qb": 1
-   }
-  },
-  {
    "roster_id": 8,
    "team": "Give Lamar his Flowers",
    "manager": "Bernie55",
@@ -4017,24 +4321,6 @@
     "narrow": 2,
     "bench_rb": 1,
     "best_wr": 1
-   }
-  },
-  {
-   "roster_id": 11,
-   "team": "2 Drakes Sutton Cock ",
-   "manager": "2Legit2QuitFantasy",
-   "avatar": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
-   "total": 14,
-   "counts": {
-    "bench_wr": 3,
-    "best_wr": 3,
-    "blowout": 1,
-    "bench_qb": 2,
-    "money_shot": 1,
-    "overachiever": 1,
-    "best_qb": 1,
-    "narrow": 1,
-    "taco": 1
    }
   }
  ]
